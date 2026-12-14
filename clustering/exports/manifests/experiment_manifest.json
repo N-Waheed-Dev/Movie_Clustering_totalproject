@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "2.0.0",
+  "experimentId": "cinescope-research-upgrade-v2",
+  "datasetHash": "706dd5c6ac2452ed",
+  "timestampUtc": "2026-12-13T13:53:08Z",
+  "nMovies": 7990,
+  "nAlgorithms": 15,
+  "algorithms": [
+    "K-Means",
+    "K-Medoids",
+    "BIRCH",
+    "Chameleon",
+    "DBSCAN",
+    "OPTICS",
+    "DENCLUE",
+    "HDBSCAN",
+    "Bisecting K-Means",
+    "GMM",
+    "Agglomerative Ward",
+    "SC-FAGC",
+    "GBCT",
+    "SAGBC",
+    "DPC-MDNN"
+  ],
+  "bestModel": "K-Means",
+  "categoryWinners": {
+    "Best Overall (Multi-Criteria Gate + Mean Rank)": "K-Means",
+    "Best Clustering Quality (Silhouette, Coverage <=10% Noise)": "DENCLUE",
+    "Best Stability (Bootstrap ARI)": "DBSCAN",
+    "Fastest Fit Time": "Bisecting K-Means",
+    "Lowest Peak Memory": "BIRCH",
+    "Best Cluster Balance (Lowest Size CV)": "SC-FAGC",
+    "Best Noise-Aware Partition (Density Eligible)": "HDBSCAN",
+    "Best Movie Grouping Fit (Rank-1 Feasible)": "K-Means"
+  }
+}

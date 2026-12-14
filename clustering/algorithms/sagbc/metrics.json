@@ -1,0 +1,93 @@
+{
+  "key": "SAGBC",
+  "label": "SAGBC",
+  "slug": "sagbc",
+  "track": "Research",
+  "family": "Structure-Aware Granular Ball",
+  "learningMode": "Transductive",
+  "parametric": false,
+  "supportsNoise": true,
+  "predictionNote": "Transductive soft Gaussian anchor affiliation + shared-point dual-constraint MSF graph clustering.",
+  "tuningMethod": "Transductive Validity + Subsample ARI Search",
+  "citation": "Wang & Du (Information Sciences 740, June 2026)",
+  "doi": "10.1016/j.ins.2026.123224",
+  "repo": "github.com/Du-Team/SAGBC",
+  "description": "Splits farthest-pair granular-ball anchors, forms Gaussian-weighted soft K-NN affiliations & adaptive radii, links overlapping balls within 2*r_i, and extracts Minimum Spanning Forest components.",
+  "bestParams": "{'leaf_max': 96, 'K_nn': 3, 'min_cluster_size': 25}",
+  "nClusters": 8,
+  "noisePct": 3.9,
+  "noiseCount": 312,
+  "nEvaluated": 7678,
+  "silhouette": 0.5003,
+  "daviesBouldin": 0.6495,
+  "calinskiHarabasz": 3381.5,
+  "sizeCv": 1.1292,
+  "minSize": 204,
+  "maxSize": 3076,
+  "medianSize": 483.5,
+  "runtimeS": 1.3576,
+  "peakMemoryMb": 286.5,
+  "stabilityAri": 0.7553,
+  "stabilityStd": 0.1397,
+  "stabilityCi95": [
+    0.6086,
+    0.9019
+  ],
+  "seedDeterministic": false,
+  "seedAriMean": 0.8331,
+  "seedAriStd": 0.1026,
+  "objectiveName": "Particles / Graph Edges",
+  "objectiveValue": 112.0,
+  "extraDiagnostics": {
+    "converged": true,
+    "n_iter": null
+  },
+  "nmiGenre": 0.3359,
+  "ariGenre": 0.0978,
+  "validPartition": true,
+  "coverage": true,
+  "granularity": true,
+  "stability": true,
+  "feasible": true,
+  "meanRank": 6.2,
+  "selectionRank": 8,
+  "configsTested": 6,
+  "validConfigs": 5,
+  "bestTuningScore": 0.4522,
+  "executionStatus": "Completed",
+  "clusterSizes": [
+    {
+      "clusterId": 0,
+      "count": 3076
+    },
+    {
+      "clusterId": 1,
+      "count": 2244
+    },
+    {
+      "clusterId": 2,
+      "count": 403
+    },
+    {
+      "clusterId": 3,
+      "count": 564
+    },
+    {
+      "clusterId": 4,
+      "count": 268
+    },
+    {
+      "clusterId": 5,
+      "count": 204
+    },
+    {
+      "clusterId": 6,
+      "count": 264
+    },
+    {
+      "clusterId": 7,
+      "count": 655
+    }
+  ],
+  "diagnosticPlot": "data/viz/individual/sagbc_diagnostics.png"
+}

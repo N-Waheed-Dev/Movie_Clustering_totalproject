@@ -1,0 +1,113 @@
+{
+  "key": "GMM",
+  "label": "Gaussian Mixture Model",
+  "slug": "gmm",
+  "track": "Bonus",
+  "family": "Probabilistic Model-Based",
+  "learningMode": "Inductive",
+  "parametric": true,
+  "supportsNoise": false,
+  "predictionNote": "Inductive Bayesian posterior P(z_k | x) assignment; exposes full soft probability matrix and AIC/BIC.",
+  "tuningMethod": "Holdout Log-Likelihood / Silhouette GridSearchCV (75/25)",
+  "citation": "Dempster, Laird & Rubin (EM 1977)",
+  "doi": "10.1111/j.2517-6161.1977.tb01600.x",
+  "repo": "scikit-learn",
+  "description": "Fits a probabilistic mixture of multivariate Gaussians via Expectation-Maximization, providing soft membership probabilities alongside AIC/BIC selection.",
+  "bestParams": "{'covariance_type': 'full', 'n_components': 12}",
+  "nClusters": 12,
+  "noisePct": 0.0,
+  "noiseCount": 0,
+  "nEvaluated": 7990,
+  "silhouette": 0.5043,
+  "daviesBouldin": 0.7959,
+  "calinskiHarabasz": 4669.9,
+  "sizeCv": 0.7049,
+  "minSize": 256,
+  "maxSize": 1874,
+  "medianSize": 516.5,
+  "runtimeS": 0.1732,
+  "peakMemoryMb": 4.7,
+  "stabilityAri": 0.7212,
+  "stabilityStd": 0.1104,
+  "stabilityCi95": [
+    0.6053,
+    0.837
+  ],
+  "seedDeterministic": false,
+  "seedAriMean": 0.7978,
+  "seedAriStd": 0.1909,
+  "objectiveName": "BIC (Lower Better)",
+  "objectiveValue": -4262.8,
+  "extraDiagnostics": {
+    "converged": true,
+    "n_iter": 3.0,
+    "aic": -9788.7,
+    "bic": -4262.8,
+    "log_likelihood": 0.7114,
+    "mean_posterior_entropy": 0.002
+  },
+  "nmiGenre": 0.4246,
+  "ariGenre": 0.1983,
+  "validPartition": true,
+  "coverage": true,
+  "granularity": true,
+  "stability": true,
+  "feasible": true,
+  "meanRank": 5.0,
+  "selectionRank": 5,
+  "configsTested": 8,
+  "validConfigs": 8,
+  "bestTuningScore": 0.5104,
+  "executionStatus": "Completed",
+  "clusterSizes": [
+    {
+      "clusterId": 0,
+      "count": 1874
+    },
+    {
+      "clusterId": 1,
+      "count": 833
+    },
+    {
+      "clusterId": 2,
+      "count": 564
+    },
+    {
+      "clusterId": 3,
+      "count": 483
+    },
+    {
+      "clusterId": 4,
+      "count": 502
+    },
+    {
+      "clusterId": 5,
+      "count": 268
+    },
+    {
+      "clusterId": 6,
+      "count": 256
+    },
+    {
+      "clusterId": 7,
+      "count": 403
+    },
+    {
+      "clusterId": 8,
+      "count": 1177
+    },
+    {
+      "clusterId": 9,
+      "count": 264
+    },
+    {
+      "clusterId": 10,
+      "count": 531
+    },
+    {
+      "clusterId": 11,
+      "count": 835
+    }
+  ],
+  "diagnosticPlot": "data/viz/individual/gmm_diagnostics.png"
+}

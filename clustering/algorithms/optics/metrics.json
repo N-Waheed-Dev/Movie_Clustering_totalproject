@@ -1,0 +1,189 @@
+{
+  "key": "OPTICS",
+  "label": "OPTICS",
+  "slug": "optics",
+  "track": "Main",
+  "family": "Density Ordering",
+  "learningMode": "Transductive",
+  "parametric": false,
+  "supportsNoise": true,
+  "predictionNote": "Transductive reachability-ordering extraction (xi steepness); no native unseen-sample predict.",
+  "tuningMethod": "Transductive Validity + Subsample ARI Search",
+  "citation": "Ankerst et al. (SIGMOD 1999)",
+  "doi": "10.1145/304182.304187",
+  "repo": "scikit-learn",
+  "description": "Builds a continuous reachability ordering across varying densities and extracts hierarchical density valleys via xi slope threshold.",
+  "bestParams": "{'min_samples': 15, 'xi': 0.015, 'min_cluster_size': 120}",
+  "nClusters": 32,
+  "noisePct": 37.7,
+  "noiseCount": 3012,
+  "nEvaluated": 4978,
+  "silhouette": 0.6876,
+  "daviesBouldin": 0.5345,
+  "calinskiHarabasz": 13699.3,
+  "sizeCv": 0.1415,
+  "minSize": 121,
+  "maxSize": 201,
+  "medianSize": 148.5,
+  "runtimeS": 27.0015,
+  "peakMemoryMb": 4.01,
+  "stabilityAri": 0.9781,
+  "stabilityStd": 0.0168,
+  "stabilityCi95": [
+    0.9604,
+    0.9958
+  ],
+  "seedDeterministic": true,
+  "seedAriMean": 1.0,
+  "seedAriStd": 0.0,
+  "objectiveName": "Mean Reachability",
+  "objectiveValue": 0.1738,
+  "extraDiagnostics": {
+    "converged": true,
+    "n_iter": null
+  },
+  "nmiGenre": 0.494,
+  "ariGenre": 0.167,
+  "validPartition": false,
+  "coverage": false,
+  "granularity": true,
+  "stability": true,
+  "feasible": false,
+  "meanRank": null,
+  "selectionRank": null,
+  "configsTested": 8,
+  "validConfigs": 0,
+  "bestTuningScore": -0.9574,
+  "executionStatus": "Completed",
+  "clusterSizes": [
+    {
+      "clusterId": 0,
+      "count": 139
+    },
+    {
+      "clusterId": 1,
+      "count": 147
+    },
+    {
+      "clusterId": 2,
+      "count": 171
+    },
+    {
+      "clusterId": 3,
+      "count": 184
+    },
+    {
+      "clusterId": 4,
+      "count": 172
+    },
+    {
+      "clusterId": 5,
+      "count": 163
+    },
+    {
+      "clusterId": 6,
+      "count": 165
+    },
+    {
+      "clusterId": 7,
+      "count": 150
+    },
+    {
+      "clusterId": 8,
+      "count": 146
+    },
+    {
+      "clusterId": 9,
+      "count": 121
+    },
+    {
+      "clusterId": 10,
+      "count": 127
+    },
+    {
+      "clusterId": 11,
+      "count": 171
+    },
+    {
+      "clusterId": 12,
+      "count": 145
+    },
+    {
+      "clusterId": 13,
+      "count": 140
+    },
+    {
+      "clusterId": 14,
+      "count": 146
+    },
+    {
+      "clusterId": 15,
+      "count": 193
+    },
+    {
+      "clusterId": 16,
+      "count": 131
+    },
+    {
+      "clusterId": 17,
+      "count": 163
+    },
+    {
+      "clusterId": 18,
+      "count": 131
+    },
+    {
+      "clusterId": 19,
+      "count": 133
+    },
+    {
+      "clusterId": 20,
+      "count": 141
+    },
+    {
+      "clusterId": 21,
+      "count": 163
+    },
+    {
+      "clusterId": 22,
+      "count": 197
+    },
+    {
+      "clusterId": 23,
+      "count": 151
+    },
+    {
+      "clusterId": 24,
+      "count": 146
+    },
+    {
+      "clusterId": 25,
+      "count": 146
+    },
+    {
+      "clusterId": 26,
+      "count": 172
+    },
+    {
+      "clusterId": 27,
+      "count": 153
+    },
+    {
+      "clusterId": 28,
+      "count": 199
+    },
+    {
+      "clusterId": 29,
+      "count": 136
+    },
+    {
+      "clusterId": 30,
+      "count": 135
+    },
+    {
+      "clusterId": 31,
+      "count": 201
+    }
+  ],
+  "diagnosticPlot": "data/viz/individual/optics_diagnostics.png"
+}

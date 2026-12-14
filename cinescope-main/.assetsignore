@@ -1,0 +1,13 @@
+worker/
+wrangler.jsonc
+.wrangler/
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+.git/
+.gitignore
+README.md
+LICENSE
+design/
+screenshots/

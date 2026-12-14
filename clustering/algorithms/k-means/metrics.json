@@ -1,0 +1,109 @@
+{
+  "key": "K-Means",
+  "label": "K-Means",
+  "slug": "k-means",
+  "track": "Main",
+  "family": "Partitional (Centroid)",
+  "learningMode": "Inductive",
+  "parametric": true,
+  "supportsNoise": false,
+  "predictionNote": "Centroid-based inductive nearest-centroid assignment.",
+  "tuningMethod": "Holdout GridSearchCV (75/25)",
+  "citation": "MacQueen (1967) / Lloyd (1982)",
+  "doi": "Classic Baseline",
+  "repo": "scikit-learn",
+  "description": "Minimizes within-cluster sum of squared Euclidean distances around k centroids via Lloyd's alternating updates.",
+  "bestParams": "{'init': 'k-means++', 'n_clusters': 12, 'n_init': 10}",
+  "nClusters": 12,
+  "noisePct": 0.0,
+  "noiseCount": 0,
+  "nEvaluated": 7990,
+  "silhouette": 0.517,
+  "daviesBouldin": 0.7645,
+  "calinskiHarabasz": 4835.6,
+  "sizeCv": 0.7624,
+  "minSize": 153,
+  "maxSize": 1795,
+  "medianSize": 527.0,
+  "runtimeS": 0.1516,
+  "peakMemoryMb": 1.54,
+  "stabilityAri": 0.9572,
+  "stabilityStd": 0.0333,
+  "stabilityCi95": [
+    0.9223,
+    0.9921
+  ],
+  "seedDeterministic": false,
+  "seedAriMean": 0.9391,
+  "seedAriStd": 0.0626,
+  "objectiveName": "Inertia (SSE)",
+  "objectiveValue": 57676.62,
+  "extraDiagnostics": {
+    "converged": true,
+    "n_iter": 15.0
+  },
+  "nmiGenre": 0.429,
+  "ariGenre": 0.2115,
+  "validPartition": true,
+  "coverage": true,
+  "granularity": true,
+  "stability": true,
+  "feasible": true,
+  "meanRank": 2.8,
+  "selectionRank": 1,
+  "configsTested": 16,
+  "validConfigs": 16,
+  "bestTuningScore": 0.5229,
+  "executionStatus": "Completed",
+  "clusterSizes": [
+    {
+      "clusterId": 0,
+      "count": 1795
+    },
+    {
+      "clusterId": 1,
+      "count": 564
+    },
+    {
+      "clusterId": 2,
+      "count": 552
+    },
+    {
+      "clusterId": 3,
+      "count": 868
+    },
+    {
+      "clusterId": 4,
+      "count": 153
+    },
+    {
+      "clusterId": 5,
+      "count": 502
+    },
+    {
+      "clusterId": 6,
+      "count": 268
+    },
+    {
+      "clusterId": 7,
+      "count": 403
+    },
+    {
+      "clusterId": 8,
+      "count": 943
+    },
+    {
+      "clusterId": 9,
+      "count": 1422
+    },
+    {
+      "clusterId": 10,
+      "count": 256
+    },
+    {
+      "clusterId": 11,
+      "count": 264
+    }
+  ],
+  "diagnosticPlot": "data/viz/individual/k-means_diagnostics.png"
+}

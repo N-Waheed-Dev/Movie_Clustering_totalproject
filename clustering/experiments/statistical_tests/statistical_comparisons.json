@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "2.0.0",
+  "experimentId": "cinescope-research-upgrade-v2",
+  "timestampUtc": "2026-12-13T13:53:08Z",
+  "referenceModel": "K-Means",
+  "nBootstrapFolds": 6,
+  "bootstrapFraction": 0.7,
+  "note": "Paired Wilcoxon signed-rank tests with Holm-Bonferroni correction across 6 shared 70% bootstrap resamples (minimum attainable two-sided p-value with n=6 is 0.03125).",
+  "pairwise": [
+    {
+      "comparedModel": "BIRCH",
+      "nPairedFolds": 6,
+      "meanAriDiff": 0.2271,
+      "wilcoxonStat": 0.0,
+      "pValueRaw": 0.03125,
+      "pValueHolm": 0.4375,
+      "cliffsDelta": 1.0,
+      "significantHolm05": false
+    },
+    {
+      "comparedModel": "Chameleon",
+      "nPairedFolds": 6,
+      "meanAriDiff": 0.4251,
+      "wilcoxonStat": 0.0,
+      "pValueRaw": 0.03125,
+      "pValueHolm": 0.4375,
+      "cliffsDelta": 1.0,
+      "significantHolm05": false
+    },
+    {
+      "comparedModel": "Bisecting K-Means",
+      "nPairedFolds": 6,
+      "meanAriDiff": 0.1834,
+      "wilcoxonStat": 0.0,
+      "pValueRaw": 0.03125,
+      "pValueHolm": 0.4375,
+      "cliffsDelta": 1.0,
+      "significantHolm05": false
+    },
+    {
+      "comparedModel": "GMM",
+      "nPairedFolds": 6,
+      "meanAriDiff": 0.236,
+      "wilcoxonStat": 0.0,
+      "pValueRaw": 0.03125,
+      "pValueHolm": 0.4375,
+      "cliffsDelta": 1.0,
+      "significantHolm05": false
+    },
+    {
+      "comparedModel": "SAGBC",
+      "nPairedFolds": 6,
+      "meanAriDiff": 0.2019,
+      "wilcoxonStat": 0.0,
+      "pValueRaw": 0.03125,
+      "pValueHolm": 0.4375,
+      "cliffsDelta": 1.0,
+      "significantHolm05": false
+    },
+    {
+      "comparedModel": "DPC-MDNN",
+      "nPairedFolds": 6,
+      "meanAriDiff": 0.5861,
+      "wilcoxonStat": 0.0,
+      "pValueRaw": 0.03125,
+      "pValueHolm": 0.4375,
+      "cliffsDelta": 1.0,
+      "significantHolm05": false
+    },
+    {
+      "comparedModel": "SC-FAGC",
+      "nPairedFolds": 6,
+      "meanAriDiff": 0.1545,
+      "wilcoxonStat": 0.0,
+      "pValueRaw": 0.03125,
+      "pValueHolm": 0.4375,
+      "cliffsDelta": 1.0,
+      "significantHolm05": false
+    },
+    {
+      "comparedModel": "OPTICS",
+      "nPairedFolds": 6,
+      "meanAriDiff": -0.0209,
+      "wilcoxonStat": 1.0,
+      "pValueRaw": 0.0625,
+      "pValueHolm": 0.4375,
+      "cliffsDelta": -0.3889,
+      "significantHolm05": false
+    },
+    {
+      "comparedModel": "K-Medoids",
+      "nPairedFolds": 6,
+      "meanAriDiff": -0.0219,
+      "wilcoxonStat": 3.0,
+      "pValueRaw": 0.15625,
+      "pValueHolm": 0.9375,
+      "cliffsDelta": -0.5556,
+      "significantHolm05": false
+    },
+    {
+      "comparedModel": "DBSCAN",
+      "nPairedFolds": 6,
+      "meanAriDiff": -0.0295,
+      "wilcoxonStat": 5.0,
+      "pValueRaw": 0.3125,
+      "pValueHolm": 1.0,
+      "cliffsDelta": -0.6667,
+      "significantHolm05": false
+    },
+    {
+      "comparedModel": "DENCLUE",
+      "nPairedFolds": 6,
+      "meanAriDiff": -0.0113,
+      "wilcoxonStat": 7.0,
+      "pValueRaw": 0.5625,
+      "pValueHolm": 1.0,
+      "cliffsDelta": -0.2222,
+      "significantHolm05": false
+    },
+    {
+      "comparedModel": "HDBSCAN",
+      "nPairedFolds": 6,
+      "meanAriDiff": 0.071,
+      "wilcoxonStat": 8.0,
+      "pValueRaw": 0.6875,
+      "pValueHolm": 1.0,
+      "cliffsDelta": -0.0556,
+      "significantHolm05": false
+    },
+    {
+      "comparedModel": "GBCT",
+      "nPairedFolds": 6,
+      "meanAriDiff": 0.0028,
+      "wilcoxonStat": 10.0,
+      "pValueRaw": 1.0,
+      "pValueHolm": 1.0,
+      "cliffsDelta": -0.0556,
+      "significantHolm05": false
+    },
+    {
+      "comparedModel": "Agglomerative Ward",
+      "nPairedFolds": 6,
+      "meanAriDiff": 0.0188,
+      "wilcoxonStat": 10.0,
+      "pValueRaw": 1.0,
+      "pValueHolm": 1.0,
+      "cliffsDelta": -0.2778,
+      "significantHolm05": false
+    }
+  ],
+  "sensitivityWinnerCounts": {
+    "DENCLUE": 27,
+    "K-Means": 18,
+    "K-Medoids": 15,
+    "GMM": 12,
+    "HDBSCAN": 9
+  }
+}

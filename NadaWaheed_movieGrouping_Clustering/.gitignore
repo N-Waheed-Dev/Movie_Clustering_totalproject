@@ -1,0 +1,30 @@
+# Python & Jupyter artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.cache/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Environment variables, API tokens & local secrets (NEVER commit)
+.env
+.env.*
+.dev.vars
+*.key
+*.pem
+*secrets*.json
+
+# Raw TMDB dataset & checkpoints (tmdb_credits_raw.csv is ~258 MB; exceeds GitHub 100 MB limit)
+data/raw/
+data/checkpoints/
+
+# Temporary TMDB API unit-test cache & Wrangler local deploy temp/cache
+artifacts/_test_tmdb_cache.json
+.wrangler/

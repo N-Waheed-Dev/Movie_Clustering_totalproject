@@ -1,0 +1,136 @@
+model,tuning_method,params,score,holdout_silhouette,stability_ari,n_clusters,noise_pct,fit_time_s,valid
+K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'k-means++', 'n_clusters': 12, 'n_init': 10}",0.5229,0.5229,,,,0.059,True
+K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'k-means++', 'n_clusters': 12, 'n_init': 5}",0.5109,0.5109,,,,0.029,True
+K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'random', 'n_clusters': 12, 'n_init': 10}",0.4906,0.4906,,,,0.039,True
+K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'random', 'n_clusters': 10, 'n_init': 5}",0.4852,0.4852,,,,0.021,True
+K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'random', 'n_clusters': 10, 'n_init': 10}",0.4852,0.4852,,,,0.032,True
+K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'random', 'n_clusters': 12, 'n_init': 5}",0.4643,0.4643,,,,0.022,True
+K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'k-means++', 'n_clusters': 8, 'n_init': 10}",0.4634,0.4634,,,,0.043,True
+K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'k-means++', 'n_clusters': 10, 'n_init': 10}",0.4559,0.4559,,,,0.052,True
+K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'k-means++', 'n_clusters': 10, 'n_init': 5}",0.4559,0.4559,,,,0.023,True
+K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'random', 'n_clusters': 8, 'n_init': 5}",0.4534,0.4534,,,,0.018,True
+K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'random', 'n_clusters': 8, 'n_init': 10}",0.4534,0.4534,,,,0.033,True
+K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'k-means++', 'n_clusters': 6, 'n_init': 5}",0.4502,0.4502,,,,0.022,True
+K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'k-means++', 'n_clusters': 6, 'n_init': 10}",0.4502,0.4502,,,,0.038,True
+K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'random', 'n_clusters': 6, 'n_init': 5}",0.4476,0.4476,,,,0.018,True
+K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'random', 'n_clusters': 6, 'n_init': 10}",0.4476,0.4476,,,,0.03,True
+K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'k-means++', 'n_clusters': 8, 'n_init': 5}",0.4425,0.4425,,,,0.025,True
+K-Medoids,Inductive Holdout GridSearchCV (75/25),"{'metric': 'euclidean', 'n_clusters': 10}",0.4707,0.4707,,,,1.162,True
+K-Medoids,Inductive Holdout GridSearchCV (75/25),"{'metric': 'euclidean', 'n_clusters': 6}",0.4501,0.4501,,,,1.331,True
+K-Medoids,Inductive Holdout GridSearchCV (75/25),"{'metric': 'cosine', 'n_clusters': 10}",0.4417,0.4417,,,,1.38,True
+K-Medoids,Inductive Holdout GridSearchCV (75/25),"{'metric': 'euclidean', 'n_clusters': 8}",0.4196,0.4196,,,,0.973,True
+K-Medoids,Inductive Holdout GridSearchCV (75/25),"{'metric': 'cosine', 'n_clusters': 8}",0.4022,0.4022,,,,0.977,True
+K-Medoids,Inductive Holdout GridSearchCV (75/25),"{'metric': 'cosine', 'n_clusters': 6}",0.3265,0.3265,,,,1.143,True
+BIRCH,Inductive Holdout GridSearchCV (75/25),"{'branching_factor': 50, 'n_clusters': 10, 'threshold': 0.3}",0.4711,0.4711,,,,0.136,True
+BIRCH,Inductive Holdout GridSearchCV (75/25),"{'branching_factor': 50, 'n_clusters': 8, 'threshold': 0.5}",0.4257,0.4257,,,,0.128,True
+BIRCH,Inductive Holdout GridSearchCV (75/25),"{'branching_factor': 50, 'n_clusters': 6, 'threshold': 0.7}",0.4227,0.4227,,,,0.132,True
+BIRCH,Inductive Holdout GridSearchCV (75/25),"{'branching_factor': 50, 'n_clusters': 10, 'threshold': 0.7}",0.4151,0.4151,,,,0.132,True
+BIRCH,Inductive Holdout GridSearchCV (75/25),"{'branching_factor': 50, 'n_clusters': 8, 'threshold': 0.3}",0.4096,0.4096,,,,0.134,True
+BIRCH,Inductive Holdout GridSearchCV (75/25),"{'branching_factor': 50, 'n_clusters': 10, 'threshold': 0.5}",0.3984,0.3984,,,,0.129,True
+BIRCH,Inductive Holdout GridSearchCV (75/25),"{'branching_factor': 50, 'n_clusters': 6, 'threshold': 0.3}",0.3553,0.3553,,,,0.164,True
+BIRCH,Inductive Holdout GridSearchCV (75/25),"{'branching_factor': 50, 'n_clusters': 6, 'threshold': 0.5}",0.3542,0.3542,,,,0.134,True
+BIRCH,Inductive Holdout GridSearchCV (75/25),"{'branching_factor': 50, 'n_clusters': 8, 'threshold': 0.7}",0.3435,0.3435,,,,0.134,True
+Chameleon,Transductive Validity + Subsample ARI Search,"{'n_clusters': 8, 'n_sub': 48, 'knn': 12, 'alpha': 1.5}",0.2374,0.2508,0.8933,8.0,0.0,0.386,True
+Chameleon,Transductive Validity + Subsample ARI Search,"{'n_clusters': 8, 'n_sub': 48, 'knn': 12, 'alpha': 2.0}",0.2311,0.2441,0.8933,8.0,0.0,0.354,True
+Chameleon,Transductive Validity + Subsample ARI Search,"{'n_clusters': 8, 'n_sub': 48, 'knn': 15, 'alpha': 1.5}",0.2517,0.3639,0.3835,8.0,0.0,0.32,True
+Chameleon,Transductive Validity + Subsample ARI Search,"{'n_clusters': 8, 'n_sub': 48, 'knn': 15, 'alpha': 2.0}",0.2567,0.371,0.3835,8.0,0.0,0.318,True
+Chameleon,Transductive Validity + Subsample ARI Search,"{'n_clusters': 10, 'n_sub': 48, 'knn': 12, 'alpha': 1.5}",0.1729,0.2234,0.548,10.0,0.0,0.365,True
+Chameleon,Transductive Validity + Subsample ARI Search,"{'n_clusters': 10, 'n_sub': 48, 'knn': 12, 'alpha': 2.0}",0.1786,0.2307,0.548,10.0,0.0,0.343,True
+Chameleon,Transductive Validity + Subsample ARI Search,"{'n_clusters': 10, 'n_sub': 48, 'knn': 15, 'alpha': 1.5}",0.2393,0.3646,0.3126,10.0,0.0,0.48,True
+Chameleon,Transductive Validity + Subsample ARI Search,"{'n_clusters': 10, 'n_sub': 48, 'knn': 15, 'alpha': 2.0}",0.2467,0.3759,0.3126,10.0,0.0,0.317,True
+Chameleon,Transductive Validity + Subsample ARI Search,"{'n_clusters': 12, 'n_sub': 48, 'knn': 12, 'alpha': 1.5}",0.1979,0.2676,0.4792,12.0,0.0,0.353,True
+Chameleon,Transductive Validity + Subsample ARI Search,"{'n_clusters': 12, 'n_sub': 48, 'knn': 12, 'alpha': 2.0}",0.1954,0.2642,0.4792,12.0,0.0,0.387,True
+Chameleon,Transductive Validity + Subsample ARI Search,"{'n_clusters': 12, 'n_sub': 48, 'knn': 15, 'alpha': 1.5}",0.2263,0.2909,0.5561,12.0,0.0,0.372,True
+Chameleon,Transductive Validity + Subsample ARI Search,"{'n_clusters': 12, 'n_sub': 48, 'knn': 15, 'alpha': 2.0}",0.2547,0.3274,0.5561,12.0,0.0,0.378,True
+DBSCAN,Transductive k-NN Knee + Validity/Stability Search,"{'eps': 0.453, 'min_samples': 12}",-0.932,0.6897,0.9806,111.0,1.35,0.146,False
+DBSCAN,Transductive k-NN Knee + Validity/Stability Search,"{'eps': 0.453, 'min_samples': 15}",-0.9307,0.7115,0.9634,108.0,2.57,0.164,False
+DBSCAN,Transductive k-NN Knee + Validity/Stability Search,"{'eps': 0.453, 'min_samples': 20}",-0.9321,0.7184,0.9571,101.0,5.44,0.163,False
+DBSCAN,Transductive k-NN Knee + Validity/Stability Search,"{'eps': 0.562, 'min_samples': 12}",-0.9413,0.5926,0.7613,85.0,0.88,0.241,False
+DBSCAN,Transductive k-NN Knee + Validity/Stability Search,"{'eps': 0.562, 'min_samples': 15}",-0.9361,0.6481,0.881,86.0,1.38,0.152,False
+DBSCAN,Transductive k-NN Knee + Validity/Stability Search,"{'eps': 0.562, 'min_samples': 20}",-0.9347,0.6715,0.973,83.0,2.82,0.145,False
+DBSCAN,Transductive k-NN Knee + Validity/Stability Search,"{'eps': 0.793, 'min_samples': 12}",-0.9496,0.5056,0.9509,61.0,0.25,0.181,False
+DBSCAN,Transductive k-NN Knee + Validity/Stability Search,"{'eps': 0.793, 'min_samples': 15}",-0.9503,0.4995,0.9426,59.0,0.58,0.26,False
+DBSCAN,Transductive k-NN Knee + Validity/Stability Search,"{'eps': 0.793, 'min_samples': 20}",-0.9512,0.494,0.9467,57.0,1.21,0.189,False
+DBSCAN,Transductive k-NN Knee + Validity/Stability Search,"{'eps': 1.1, 'min_samples': 12}",-0.9542,0.4586,0.9787,40.0,0.11,0.23,False
+DBSCAN,Transductive k-NN Knee + Validity/Stability Search,"{'eps': 1.1, 'min_samples': 15}",-0.9534,0.467,0.9855,40.0,0.11,0.229,False
+DBSCAN,Transductive k-NN Knee + Validity/Stability Search,"{'eps': 1.1, 'min_samples': 20}",-0.9542,0.4599,0.9854,39.0,0.34,0.231,False
+DBSCAN,Transductive k-NN Knee + Validity/Stability Search,"{'eps': 1.35, 'min_samples': 12}",-0.9667,0.333,0.9708,32.0,0.11,0.271,False
+DBSCAN,Transductive k-NN Knee + Validity/Stability Search,"{'eps': 1.35, 'min_samples': 15}",-0.9659,0.3412,0.9707,32.0,0.11,0.257,False
+DBSCAN,Transductive k-NN Knee + Validity/Stability Search,"{'eps': 1.35, 'min_samples': 20}",-0.9652,0.3487,0.9706,31.0,0.34,0.287,False
+DBSCAN,Transductive k-NN Knee + Validity/Stability Search,"{'eps': 1.55, 'min_samples': 12}",0.455,0.4558,0.9989,25.0,0.11,0.331,True
+DBSCAN,Transductive k-NN Knee + Validity/Stability Search,"{'eps': 1.55, 'min_samples': 15}",0.447,0.4477,0.9989,25.0,0.11,0.315,True
+DBSCAN,Transductive k-NN Knee + Validity/Stability Search,"{'eps': 1.55, 'min_samples': 20}",0.4502,0.452,0.9989,24.0,0.34,0.292,True
+OPTICS,Transductive Validity + Subsample ARI Search,"{'min_samples': 15, 'xi': 0.015, 'min_cluster_size': 120}",-0.9574,0.6843,,32.0,37.7,11.93,False
+OPTICS,Transductive Validity + Subsample ARI Search,"{'min_samples': 15, 'xi': 0.015, 'min_cluster_size': 180}",-0.9625,0.6492,,20.0,42.19,11.284,False
+OPTICS,Transductive Validity + Subsample ARI Search,"{'min_samples': 15, 'xi': 0.03, 'min_cluster_size': 120}",-0.9574,0.7188,,30.0,40.75,11.902,False
+OPTICS,Transductive Validity + Subsample ARI Search,"{'min_samples': 15, 'xi': 0.03, 'min_cluster_size': 180}",-0.9631,0.6549,,19.0,43.58,11.62,False
+OPTICS,Transductive Validity + Subsample ARI Search,"{'min_samples': 20, 'xi': 0.015, 'min_cluster_size': 120}",-0.9588,0.6884,,31.0,40.11,11.056,False
+OPTICS,Transductive Validity + Subsample ARI Search,"{'min_samples': 20, 'xi': 0.015, 'min_cluster_size': 180}",-0.9623,0.6408,,21.0,41.21,11.416,False
+OPTICS,Transductive Validity + Subsample ARI Search,"{'min_samples': 20, 'xi': 0.03, 'min_cluster_size': 120}",-0.9589,0.721,,29.0,42.93,10.141,False
+OPTICS,Transductive Validity + Subsample ARI Search,"{'min_samples': 20, 'xi': 0.03, 'min_cluster_size': 180}",-0.9639,0.6695,,19.0,46.05,10.493,False
+DENCLUE,Transductive Validity + Subsample ARI Search,"{'sigma': 1.05, 'xi': 0.02, 'merge_tol': 1.0}",0.4423,0.6003,,26.0,1.78,22.452,True
+DENCLUE,Transductive Validity + Subsample ARI Search,"{'sigma': 1.05, 'xi': 0.03, 'merge_tol': 1.0}",0.4437,0.6023,,26.0,1.78,22.046,True
+DENCLUE,Transductive Validity + Subsample ARI Search,"{'sigma': 1.35, 'xi': 0.02, 'merge_tol': 1.0}",0.4172,0.5635,,18.0,1.29,21.812,True
+DENCLUE,Transductive Validity + Subsample ARI Search,"{'sigma': 1.35, 'xi': 0.03, 'merge_tol': 1.0}",0.4134,0.5584,,18.0,1.29,22.128,True
+HDBSCAN,Transductive Validity + Subsample ARI Search,"{'min_cluster_size': 60, 'min_samples': 8}",-0.9395,0.671,0.9276,44.0,9.85,0.827,False
+HDBSCAN,Transductive Validity + Subsample ARI Search,"{'min_cluster_size': 60, 'min_samples': 15}",-0.9374,0.6813,0.6369,43.0,8.09,0.743,False
+HDBSCAN,Transductive Validity + Subsample ARI Search,"{'min_cluster_size': 100, 'min_samples': 8}",0.5378,0.5672,0.9881,28.0,4.63,0.809,True
+HDBSCAN,Transductive Validity + Subsample ARI Search,"{'min_cluster_size': 100, 'min_samples': 15}",0.4631,0.5795,0.6818,29.0,4.97,0.946,True
+HDBSCAN,Transductive Validity + Subsample ARI Search,"{'min_cluster_size': 140, 'min_samples': 8}",0.4393,0.5402,0.7923,20.0,9.25,0.986,True
+HDBSCAN,Transductive Validity + Subsample ARI Search,"{'min_cluster_size': 140, 'min_samples': 15}",0.4482,0.5516,0.7928,20.0,9.36,0.891,True
+Bisecting K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'random', 'n_clusters': 12}",0.5073,0.5073,,,,0.04,True
+Bisecting K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'random', 'n_clusters': 10}",0.473,0.473,,,,0.024,True
+Bisecting K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'k-means++', 'n_clusters': 6}",0.4493,0.4493,,,,0.008,True
+Bisecting K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'random', 'n_clusters': 8}",0.4462,0.4462,,,,0.017,True
+Bisecting K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'k-means++', 'n_clusters': 8}",0.4431,0.4431,,,,0.057,True
+Bisecting K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'random', 'n_clusters': 6}",0.4216,0.4216,,,,0.013,True
+Bisecting K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'k-means++', 'n_clusters': 12}",0.41,0.41,,,,0.041,True
+Bisecting K-Means,Inductive Holdout GridSearchCV (75/25),"{'init': 'k-means++', 'n_clusters': 10}",0.4035,0.4035,,,,0.025,True
+GMM,Inductive Holdout GridSearchCV (75/25),"{'covariance_type': 'full', 'n_components': 12}",0.5104,0.5104,,,,0.143,True
+GMM,Inductive Holdout GridSearchCV (75/25),"{'covariance_type': 'full', 'n_components': 10}",0.4728,0.4728,,,,0.145,True
+GMM,Inductive Holdout GridSearchCV (75/25),"{'covariance_type': 'diag', 'n_components': 12}",0.4696,0.4696,,,,0.09,True
+GMM,Inductive Holdout GridSearchCV (75/25),"{'covariance_type': 'full', 'n_components': 8}",0.4393,0.4393,,,,0.093,True
+GMM,Inductive Holdout GridSearchCV (75/25),"{'covariance_type': 'diag', 'n_components': 10}",0.4338,0.4338,,,,0.094,True
+GMM,Inductive Holdout GridSearchCV (75/25),"{'covariance_type': 'full', 'n_components': 6}",0.393,0.393,,,,0.108,True
+GMM,Inductive Holdout GridSearchCV (75/25),"{'covariance_type': 'diag', 'n_components': 6}",0.3879,0.3879,,,,0.074,True
+GMM,Inductive Holdout GridSearchCV (75/25),"{'covariance_type': 'diag', 'n_components': 8}",0.3503,0.3503,,,,0.091,True
+Agglomerative Ward,Transductive Validity + Subsample ARI Search,"{'n_clusters': 6, 'linkage': 'ward'}",0.4249,0.4249,1.0,6.0,0.0,1.638,True
+Agglomerative Ward,Transductive Validity + Subsample ARI Search,"{'n_clusters': 8, 'linkage': 'ward'}",0.4256,0.4471,0.904,8.0,0.0,1.767,True
+Agglomerative Ward,Transductive Validity + Subsample ARI Search,"{'n_clusters': 10, 'linkage': 'ward'}",0.4245,0.4783,0.775,10.0,0.0,1.883,True
+Agglomerative Ward,Transductive Validity + Subsample ARI Search,"{'n_clusters': 12, 'linkage': 'ward'}",0.4541,0.512,0.7738,12.0,0.0,2.036,True
+SC-FAGC,Inductive Holdout GridSearchCV (75/25),"{'knn': 15, 'n_anchors': 128, 'n_clusters': 12}",0.456,0.456,,,,1.329,True
+SC-FAGC,Inductive Holdout GridSearchCV (75/25),"{'knn': 15, 'n_anchors': 256, 'n_clusters': 10}",0.414,0.414,,,,2.482,True
+SC-FAGC,Inductive Holdout GridSearchCV (75/25),"{'knn': 15, 'n_anchors': 256, 'n_clusters': 12}",0.4111,0.4111,,,,2.429,True
+SC-FAGC,Inductive Holdout GridSearchCV (75/25),"{'knn': 15, 'n_anchors': 128, 'n_clusters': 10}",0.4099,0.4099,,,,1.293,True
+SC-FAGC,Inductive Holdout GridSearchCV (75/25),"{'knn': 10, 'n_anchors': 128, 'n_clusters': 12}",0.3934,0.3934,,,,1.392,True
+SC-FAGC,Inductive Holdout GridSearchCV (75/25),"{'knn': 10, 'n_anchors': 256, 'n_clusters': 12}",0.378,0.378,,,,2.494,True
+SC-FAGC,Inductive Holdout GridSearchCV (75/25),"{'knn': 10, 'n_anchors': 128, 'n_clusters': 10}",0.3733,0.3733,,,,1.27,True
+SC-FAGC,Inductive Holdout GridSearchCV (75/25),"{'knn': 10, 'n_anchors': 256, 'n_clusters': 10}",0.3384,0.3384,,,,2.451,True
+SC-FAGC,Inductive Holdout GridSearchCV (75/25),"{'knn': 15, 'n_anchors': 128, 'n_clusters': 8}",0.326,0.326,,,,1.371,True
+SC-FAGC,Inductive Holdout GridSearchCV (75/25),"{'knn': 15, 'n_anchors': 256, 'n_clusters': 8}",0.2953,0.2953,,,,2.499,True
+SC-FAGC,Inductive Holdout GridSearchCV (75/25),"{'knn': 10, 'n_anchors': 128, 'n_clusters': 8}",0.2828,0.2828,,,,1.244,True
+SC-FAGC,Inductive Holdout GridSearchCV (75/25),"{'knn': 10, 'n_anchors': 256, 'n_clusters': 8}",0.2456,0.2456,,,,2.465,True
+GBCT,Transductive Validity + Subsample ARI Search,"{'n_clusters': 8, 'percent_avg': 0.15}",0.2165,0.2886,,8.0,0.0,14.638,True
+GBCT,Transductive Validity + Subsample ARI Search,"{'n_clusters': 8, 'percent_avg': 0.25}",0.2239,0.2985,,8.0,0.0,16.466,True
+GBCT,Transductive Validity + Subsample ARI Search,"{'n_clusters': 10, 'percent_avg': 0.15}",0.276,0.368,,10.0,0.0,14.859,True
+GBCT,Transductive Validity + Subsample ARI Search,"{'n_clusters': 10, 'percent_avg': 0.25}",0.266,0.3547,,10.0,0.0,15.649,True
+GBCT,Transductive Validity + Subsample ARI Search,"{'n_clusters': 12, 'percent_avg': 0.15}",0.3353,0.447,,12.0,0.0,15.438,True
+GBCT,Transductive Validity + Subsample ARI Search,"{'n_clusters': 12, 'percent_avg': 0.25}",0.3335,0.4446,,12.0,0.0,14.96,True
+SAGBC,Transductive Validity + Subsample ARI Search,"{'leaf_max': 32, 'K_nn': 3, 'min_cluster_size': 25}",-0.9516,0.4968,0.808,45.0,2.57,0.781,False
+SAGBC,Transductive Validity + Subsample ARI Search,"{'leaf_max': 32, 'K_nn': 5, 'min_cluster_size': 25}",0.3333,0.4144,0.6087,27.0,0.0,0.775,True
+SAGBC,Transductive Validity + Subsample ARI Search,"{'leaf_max': 64, 'K_nn': 3, 'min_cluster_size': 25}",0.4379,0.4909,0.7966,22.0,0.71,0.779,True
+SAGBC,Transductive Validity + Subsample ARI Search,"{'leaf_max': 64, 'K_nn': 5, 'min_cluster_size': 25}",0.2916,0.3394,0.7186,15.0,0.0,0.814,True
+SAGBC,Transductive Validity + Subsample ARI Search,"{'leaf_max': 96, 'K_nn': 3, 'min_cluster_size': 25}",0.4522,0.5037,0.8686,8.0,3.9,0.782,True
+SAGBC,Transductive Validity + Subsample ARI Search,"{'leaf_max': 96, 'K_nn': 5, 'min_cluster_size': 25}",0.2829,0.2946,0.9204,7.0,0.0,0.773,True
+DPC-MDNN,Transductive Validity + Subsample ARI Search,"{'k_iso': 10, 'n_clusters': 8, 'noise_frac': 0.005}",0.1112,0.1488,,7.0,0.33,18.502,True
+DPC-MDNN,Transductive Validity + Subsample ARI Search,"{'k_iso': 10, 'n_clusters': 8, 'noise_frac': 0.01}",0.1122,0.1512,,6.0,1.04,0.16,True
+DPC-MDNN,Transductive Validity + Subsample ARI Search,"{'k_iso': 10, 'n_clusters': 10, 'noise_frac': 0.005}",0.1508,0.2017,,9.0,0.33,0.156,True
+DPC-MDNN,Transductive Validity + Subsample ARI Search,"{'k_iso': 10, 'n_clusters': 10, 'noise_frac': 0.01}",0.1582,0.2132,,8.0,1.04,0.153,True
+DPC-MDNN,Transductive Validity + Subsample ARI Search,"{'k_iso': 10, 'n_clusters': 12, 'noise_frac': 0.005}",0.1749,0.2339,,11.0,0.33,0.153,True
+DPC-MDNN,Transductive Validity + Subsample ARI Search,"{'k_iso': 10, 'n_clusters': 12, 'noise_frac': 0.01}",0.1661,0.2249,,9.0,1.54,0.154,True
+DPC-MDNN,Transductive Validity + Subsample ARI Search,"{'k_iso': 15, 'n_clusters': 8, 'noise_frac': 0.005}",0.0783,0.1048,,7.0,0.33,25.294,True
+DPC-MDNN,Transductive Validity + Subsample ARI Search,"{'k_iso': 15, 'n_clusters': 8, 'noise_frac': 0.01}",0.0814,0.1096,,6.0,1.04,0.155,True
+DPC-MDNN,Transductive Validity + Subsample ARI Search,"{'k_iso': 15, 'n_clusters': 10, 'noise_frac': 0.005}",0.102,0.1365,,9.0,0.33,0.154,True
+DPC-MDNN,Transductive Validity + Subsample ARI Search,"{'k_iso': 15, 'n_clusters': 10, 'noise_frac': 0.01}",0.1078,0.1465,,7.0,1.85,0.155,True
+DPC-MDNN,Transductive Validity + Subsample ARI Search,"{'k_iso': 15, 'n_clusters': 12, 'noise_frac': 0.005}",0.1701,0.2275,,11.0,0.33,0.153,True
+DPC-MDNN,Transductive Validity + Subsample ARI Search,"{'k_iso': 15, 'n_clusters': 12, 'noise_frac': 0.01}",0.171,0.2323,,9.0,1.85,0.152,True

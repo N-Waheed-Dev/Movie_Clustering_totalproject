@@ -1,0 +1,105 @@
+{
+  "key": "DPC-MDNN",
+  "label": "DPC-MDNN",
+  "slug": "dpc-mdnn",
+  "track": "Research",
+  "family": "Manifold & Natural-NN Density Peaks",
+  "learningMode": "Transductive",
+  "parametric": false,
+  "supportsNoise": true,
+  "predictionNote": "Transductive k-NN geodesic manifold shortest-path + Natural Nearest Neighbor harmonic density peak clustering.",
+  "tuningMethod": "Transductive Validity + Subsample ARI Search",
+  "citation": "Scientific Reports (2025)",
+  "doi": "Open-Access (Scientific Reports 2025)",
+  "repo": "github.com/foreverwhb-ustb/DPC-MDNN",
+  "description": "Combines k-NN shortest-path geodesic distances, parameter-free Natural Nearest Neighbors, SNN harmonic density, core merging, and single-linkage DPC clustering with micro-cluster noise filtering.",
+  "bestParams": "{'k_iso': 10, 'n_clusters': 12, 'noise_frac': 0.005}",
+  "nClusters": 11,
+  "noisePct": 0.33,
+  "noiseCount": 26,
+  "nEvaluated": 7964,
+  "silhouette": 0.2335,
+  "daviesBouldin": 0.6577,
+  "calinskiHarabasz": 867.9,
+  "sizeCv": 2.4093,
+  "minSize": 40,
+  "maxSize": 5964,
+  "medianSize": 178.0,
+  "runtimeS": 40.0433,
+  "peakMemoryMb": 776.83,
+  "stabilityAri": 0.3711,
+  "stabilityStd": 0.2153,
+  "stabilityCi95": [
+    0.1451,
+    0.5971
+  ],
+  "seedDeterministic": true,
+  "seedAriMean": 1.0,
+  "seedAriStd": 0.0,
+  "objectiveName": "Natural-NN r / Cores",
+  "objectiveValue": 157.0,
+  "extraDiagnostics": {
+    "converged": true,
+    "n_iter": 25.0
+  },
+  "nmiGenre": 0.2394,
+  "ariGenre": -0.0229,
+  "validPartition": true,
+  "coverage": true,
+  "granularity": false,
+  "stability": false,
+  "feasible": false,
+  "meanRank": null,
+  "selectionRank": null,
+  "configsTested": 12,
+  "validConfigs": 12,
+  "bestTuningScore": 0.1749,
+  "executionStatus": "Completed",
+  "clusterSizes": [
+    {
+      "clusterId": 0,
+      "count": 321
+    },
+    {
+      "clusterId": 1,
+      "count": 268
+    },
+    {
+      "clusterId": 2,
+      "count": 233
+    },
+    {
+      "clusterId": 3,
+      "count": 178
+    },
+    {
+      "clusterId": 4,
+      "count": 95
+    },
+    {
+      "clusterId": 5,
+      "count": 131
+    },
+    {
+      "clusterId": 6,
+      "count": 564
+    },
+    {
+      "clusterId": 7,
+      "count": 113
+    },
+    {
+      "clusterId": 8,
+      "count": 5964
+    },
+    {
+      "clusterId": 9,
+      "count": 40
+    },
+    {
+      "clusterId": 10,
+      "count": 57
+    }
+  ],
+  "diagnosticPlot": "data/viz/individual/dpc-mdnn_diagnostics.png"
+}

@@ -1,0 +1,109 @@
+{
+  "key": "Agglomerative Ward",
+  "label": "Agglomerative Ward",
+  "slug": "agglomerative-ward",
+  "track": "Bonus",
+  "family": "Agglomerative Hierarchical",
+  "learningMode": "Transductive",
+  "parametric": false,
+  "supportsNoise": false,
+  "predictionNote": "Transductive bottom-up Ward variance-minimization tree; cannot directly predict unseen samples without linkage proxy.",
+  "tuningMethod": "Transductive Validity + Subsample ARI Search",
+  "citation": "Ward (JASA 1963)",
+  "doi": "10.1080/01621459.1963.10500845",
+  "repo": "scikit-learn",
+  "description": "Merges pairs of clusters sequentially to minimize total within-cluster error sum-of-squares increment.",
+  "bestParams": "{'n_clusters': 12, 'linkage': 'ward'}",
+  "nClusters": 12,
+  "noisePct": 0.0,
+  "noiseCount": 0,
+  "nEvaluated": 7990,
+  "silhouette": 0.5156,
+  "daviesBouldin": 0.7771,
+  "calinskiHarabasz": 4539.1,
+  "sizeCv": 0.8296,
+  "minSize": 153,
+  "maxSize": 1887,
+  "medianSize": 468.5,
+  "runtimeS": 2.2376,
+  "peakMemoryMb": 273.94,
+  "stabilityAri": 0.9384,
+  "stabilityStd": 0.095,
+  "stabilityCi95": [
+    0.8387,
+    1.0
+  ],
+  "seedDeterministic": true,
+  "seedAriMean": 1.0,
+  "seedAriStd": 0.0,
+  "objectiveName": "Linkage Criterion",
+  "objectiveValue": null,
+  "extraDiagnostics": {
+    "converged": true,
+    "n_iter": null
+  },
+  "nmiGenre": 0.421,
+  "ariGenre": 0.1934,
+  "validPartition": true,
+  "coverage": true,
+  "granularity": true,
+  "stability": true,
+  "feasible": true,
+  "meanRank": 4.2,
+  "selectionRank": 3,
+  "configsTested": 4,
+  "validConfigs": 4,
+  "bestTuningScore": 0.4541,
+  "executionStatus": "Completed",
+  "clusterSizes": [
+    {
+      "clusterId": 0,
+      "count": 849
+    },
+    {
+      "clusterId": 1,
+      "count": 461
+    },
+    {
+      "clusterId": 2,
+      "count": 1887
+    },
+    {
+      "clusterId": 3,
+      "count": 1572
+    },
+    {
+      "clusterId": 4,
+      "count": 153
+    },
+    {
+      "clusterId": 5,
+      "count": 894
+    },
+    {
+      "clusterId": 6,
+      "count": 476
+    },
+    {
+      "clusterId": 7,
+      "count": 199
+    },
+    {
+      "clusterId": 8,
+      "count": 564
+    },
+    {
+      "clusterId": 9,
+      "count": 268
+    },
+    {
+      "clusterId": 10,
+      "count": 264
+    },
+    {
+      "clusterId": 11,
+      "count": 403
+    }
+  ],
+  "diagnosticPlot": "data/viz/individual/agglomerative-ward_diagnostics.png"
+}

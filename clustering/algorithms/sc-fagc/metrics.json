@@ -1,0 +1,105 @@
+{
+  "key": "SC-FAGC",
+  "label": "SC-FAGC",
+  "slug": "sc-fagc",
+  "track": "Research",
+  "family": "Anchor Graph + Optimal Transport",
+  "learningMode": "Semi-inductive",
+  "parametric": true,
+  "supportsNoise": false,
+  "predictionNote": "Anchor-based Label Transmission (ALT): Y_new = B_new U* over learned BKHK anchors Z.",
+  "tuningMethod": "Holdout ALT GridSearchCV (75/25)",
+  "citation": "Liu (ICML 2026 / PMLR 306:51996-52014)",
+  "doi": "PMLR:v306/jiachen26a",
+  "repo": "PMLR Vol. 306 open paper PDF",
+  "description": "Constructs BKHK anchors and parameter-free bipartite graph B, then maximizes Tr(U^T B^T B U) + eps*H(U) under bilateral size constraints via IRW & Sinkhorn DB-OT.",
+  "bestParams": "{'knn': 15, 'n_anchors': 128, 'n_clusters': 12}",
+  "nClusters": 11,
+  "noisePct": 0.0,
+  "noiseCount": 0,
+  "nEvaluated": 7990,
+  "silhouette": 0.4501,
+  "daviesBouldin": 0.8487,
+  "calinskiHarabasz": 3843.3,
+  "sizeCv": 0.444,
+  "minSize": 264,
+  "maxSize": 1272,
+  "medianSize": 793.0,
+  "runtimeS": 2.4013,
+  "peakMemoryMb": 9.0,
+  "stabilityAri": 0.8028,
+  "stabilityStd": 0.0303,
+  "stabilityCi95": [
+    0.7709,
+    0.8346
+  ],
+  "seedDeterministic": false,
+  "seedAriMean": 0.8591,
+  "seedAriStd": 0.0798,
+  "objectiveName": "Anchor-OT Objective J(U)",
+  "objectiveValue": 6134.18,
+  "extraDiagnostics": {
+    "converged": true,
+    "n_iter": 5.0
+  },
+  "nmiGenre": 0.4169,
+  "ariGenre": 0.2242,
+  "validPartition": true,
+  "coverage": true,
+  "granularity": true,
+  "stability": true,
+  "feasible": true,
+  "meanRank": 5.8,
+  "selectionRank": 7,
+  "configsTested": 12,
+  "validConfigs": 12,
+  "bestTuningScore": 0.456,
+  "executionStatus": "Completed",
+  "clusterSizes": [
+    {
+      "clusterId": 1,
+      "count": 793
+    },
+    {
+      "clusterId": 2,
+      "count": 764
+    },
+    {
+      "clusterId": 3,
+      "count": 945
+    },
+    {
+      "clusterId": 4,
+      "count": 824
+    },
+    {
+      "clusterId": 5,
+      "count": 829
+    },
+    {
+      "clusterId": 6,
+      "count": 264
+    },
+    {
+      "clusterId": 7,
+      "count": 1064
+    },
+    {
+      "clusterId": 8,
+      "count": 268
+    },
+    {
+      "clusterId": 9,
+      "count": 564
+    },
+    {
+      "clusterId": 10,
+      "count": 403
+    },
+    {
+      "clusterId": 11,
+      "count": 1272
+    }
+  ],
+  "diagnosticPlot": "data/viz/individual/sc-fagc_diagnostics.png"
+}

@@ -1,0 +1,109 @@
+{
+  "key": "GBCT",
+  "label": "GBCT",
+  "slug": "gbct",
+  "track": "Research",
+  "family": "Granular-Ball Hierarchical",
+  "learningMode": "Transductive",
+  "parametric": false,
+  "supportsNoise": false,
+  "predictionNote": "Transductive adaptive central-consistency granular-ball generation and max-linkage merging.",
+  "tuningMethod": "Transductive Validity + Subsample ARI Search",
+  "citation": "Xia, Shi, Wang, Xie, Wang & Gao (arXiv 2024)",
+  "doi": "arXiv:2410.13917",
+  "repo": "github.com/wylbdthxbw/GBC",
+  "description": "Adaptively splits multi-granularity hyperspheres using strong & average central-consistency criteria, filters sparse micro-balls, and merges via ball-boundary similarity.",
+  "bestParams": "{'n_clusters': 12, 'percent_avg': 0.15}",
+  "nClusters": 12,
+  "noisePct": 0.0,
+  "noiseCount": 0,
+  "nEvaluated": 7990,
+  "silhouette": 0.439,
+  "daviesBouldin": 0.5227,
+  "calinskiHarabasz": 1462.9,
+  "sizeCv": 2.284,
+  "minSize": 9,
+  "maxSize": 5462,
+  "medianSize": 231.5,
+  "runtimeS": 38.3897,
+  "peakMemoryMb": 170.33,
+  "stabilityAri": 0.9544,
+  "stabilityStd": 0.043,
+  "stabilityCi95": [
+    0.9093,
+    0.9995
+  ],
+  "seedDeterministic": false,
+  "seedAriMean": 1.0,
+  "seedAriStd": 0.0,
+  "objectiveName": "Granular Balls",
+  "objectiveValue": 1003.0,
+  "extraDiagnostics": {
+    "converged": true,
+    "n_iter": null
+  },
+  "nmiGenre": 0.3197,
+  "ariGenre": 0.0136,
+  "validPartition": true,
+  "coverage": true,
+  "granularity": false,
+  "stability": true,
+  "feasible": false,
+  "meanRank": null,
+  "selectionRank": null,
+  "configsTested": 6,
+  "validConfigs": 6,
+  "bestTuningScore": 0.3353,
+  "executionStatus": "Completed",
+  "clusterSizes": [
+    {
+      "clusterId": 0,
+      "count": 5462
+    },
+    {
+      "clusterId": 1,
+      "count": 26
+    },
+    {
+      "clusterId": 2,
+      "count": 9
+    },
+    {
+      "clusterId": 3,
+      "count": 476
+    },
+    {
+      "clusterId": 4,
+      "count": 403
+    },
+    {
+      "clusterId": 5,
+      "count": 264
+    },
+    {
+      "clusterId": 6,
+      "count": 153
+    },
+    {
+      "clusterId": 7,
+      "count": 268
+    },
+    {
+      "clusterId": 8,
+      "count": 199
+    },
+    {
+      "clusterId": 9,
+      "count": 109
+    },
+    {
+      "clusterId": 10,
+      "count": 57
+    },
+    {
+      "clusterId": 11,
+      "count": 564
+    }
+  ],
+  "diagnosticPlot": "data/viz/individual/gbct_diagnostics.png"
+}

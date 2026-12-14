@@ -1,0 +1,11 @@
+{
+  "verification_method": "direct_tmdb_raw_id_and_image_regex",
+  "total_movies": 7990,
+  "verification_breakdown": {
+    "verified_unique_poster": 7963,
+    "no_poster_path": 27
+  },
+  "trusted_poster_total": 7963,
+  "shared_poster_path_rows": 0,
+  "egypt_movies": 150
+}

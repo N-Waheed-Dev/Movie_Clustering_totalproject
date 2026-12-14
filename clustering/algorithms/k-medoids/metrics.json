@@ -1,0 +1,101 @@
+{
+  "key": "K-Medoids",
+  "label": "K-Medoids",
+  "slug": "k-medoids",
+  "track": "Main",
+  "family": "Partitional (Medoid)",
+  "learningMode": "Inductive",
+  "parametric": true,
+  "supportsNoise": false,
+  "predictionNote": "Medoid-based inductive nearest-exemplar assignment.",
+  "tuningMethod": "Holdout GridSearchCV (75/25)",
+  "citation": "Kaufman & Rousseeuw (1990) / Schubert & Rousseeuw (2021 FasterPAM)",
+  "doi": "10.1016/j.is.2021.101804",
+  "repo": "kmedoids",
+  "description": "Selects actual dataset films as representative medoids under Euclidean or cosine dissimilarity via FasterPAM.",
+  "bestParams": "{'metric': 'euclidean', 'n_clusters': 10}",
+  "nClusters": 10,
+  "noisePct": 0.0,
+  "noiseCount": 0,
+  "nEvaluated": 7990,
+  "silhouette": 0.4736,
+  "daviesBouldin": 0.8031,
+  "calinskiHarabasz": 4109.6,
+  "sizeCv": 0.7098,
+  "minSize": 256,
+  "maxSize": 1591,
+  "medianSize": 553.0,
+  "runtimeS": 1.9955,
+  "peakMemoryMb": 487.37,
+  "stabilityAri": 0.9791,
+  "stabilityStd": 0.0366,
+  "stabilityCi95": [
+    0.9407,
+    1.0
+  ],
+  "seedDeterministic": false,
+  "seedAriMean": 1.0,
+  "seedAriStd": 0.0,
+  "objectiveName": "Medoid Total Dissimilarity",
+  "objectiveValue": 20511.83,
+  "extraDiagnostics": {
+    "converged": true,
+    "n_iter": null
+  },
+  "nmiGenre": 0.4154,
+  "ariGenre": 0.2048,
+  "validPartition": true,
+  "coverage": true,
+  "granularity": true,
+  "stability": true,
+  "feasible": true,
+  "meanRank": 4.8,
+  "selectionRank": 4,
+  "configsTested": 6,
+  "validConfigs": 6,
+  "bestTuningScore": 0.4707,
+  "executionStatus": "Completed",
+  "clusterSizes": [
+    {
+      "clusterId": 0,
+      "count": 403
+    },
+    {
+      "clusterId": 1,
+      "count": 1491
+    },
+    {
+      "clusterId": 2,
+      "count": 564
+    },
+    {
+      "clusterId": 3,
+      "count": 1591
+    },
+    {
+      "clusterId": 4,
+      "count": 1565
+    },
+    {
+      "clusterId": 5,
+      "count": 264
+    },
+    {
+      "clusterId": 6,
+      "count": 1046
+    },
+    {
+      "clusterId": 7,
+      "count": 256
+    },
+    {
+      "clusterId": 8,
+      "count": 268
+    },
+    {
+      "clusterId": 9,
+      "count": 542
+    }
+  ],
+  "diagnosticPlot": "data/viz/individual/k-medoids_diagnostics.png"
+}

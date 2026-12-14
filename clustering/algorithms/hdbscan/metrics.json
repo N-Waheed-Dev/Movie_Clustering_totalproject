@@ -1,0 +1,173 @@
+{
+  "key": "HDBSCAN",
+  "label": "HDBSCAN",
+  "slug": "hdbscan",
+  "track": "Bonus",
+  "family": "Hierarchical Density",
+  "learningMode": "Transductive",
+  "parametric": false,
+  "supportsNoise": true,
+  "predictionNote": "Transductive mutual-reachability condensed tree & excess-of-mass stability selection.",
+  "tuningMethod": "Transductive Validity + Subsample ARI Search",
+  "citation": "Campello, Moulavi & Sander (PAKDD 2013)",
+  "doi": "10.1007/978-3-642-37456-2_14",
+  "repo": "scikit-learn",
+  "description": "Converts mutual-reachability minimum spanning tree into a condensed density hierarchy and selects clusters maximizing total persistence.",
+  "bestParams": "{'min_cluster_size': 100, 'min_samples': 8}",
+  "nClusters": 28,
+  "noisePct": 4.63,
+  "noiseCount": 370,
+  "nEvaluated": 7620,
+  "silhouette": 0.5741,
+  "daviesBouldin": 0.6246,
+  "calinskiHarabasz": 5746.5,
+  "sizeCv": 1.1843,
+  "minSize": 103,
+  "maxSize": 1817,
+  "medianSize": 182.0,
+  "runtimeS": 1.4726,
+  "peakMemoryMb": 51.25,
+  "stabilityAri": 0.8862,
+  "stabilityStd": 0.148,
+  "stabilityCi95": [
+    0.7309,
+    1.0
+  ],
+  "seedDeterministic": true,
+  "seedAriMean": 1.0,
+  "seedAriStd": 0.0,
+  "objectiveName": "Mean Membership Prob",
+  "objectiveValue": 0.8339,
+  "extraDiagnostics": {
+    "converged": true,
+    "n_iter": null
+  },
+  "nmiGenre": 0.4572,
+  "ariGenre": 0.1795,
+  "validPartition": true,
+  "coverage": true,
+  "granularity": true,
+  "stability": true,
+  "feasible": true,
+  "meanRank": 3.2,
+  "selectionRank": 2,
+  "configsTested": 6,
+  "validConfigs": 4,
+  "bestTuningScore": 0.5378,
+  "executionStatus": "Completed",
+  "clusterSizes": [
+    {
+      "clusterId": 0,
+      "count": 564
+    },
+    {
+      "clusterId": 1,
+      "count": 268
+    },
+    {
+      "clusterId": 2,
+      "count": 264
+    },
+    {
+      "clusterId": 3,
+      "count": 199
+    },
+    {
+      "clusterId": 4,
+      "count": 109
+    },
+    {
+      "clusterId": 5,
+      "count": 476
+    },
+    {
+      "clusterId": 6,
+      "count": 153
+    },
+    {
+      "clusterId": 7,
+      "count": 403
+    },
+    {
+      "clusterId": 8,
+      "count": 206
+    },
+    {
+      "clusterId": 9,
+      "count": 197
+    },
+    {
+      "clusterId": 10,
+      "count": 163
+    },
+    {
+      "clusterId": 11,
+      "count": 158
+    },
+    {
+      "clusterId": 12,
+      "count": 301
+    },
+    {
+      "clusterId": 13,
+      "count": 150
+    },
+    {
+      "clusterId": 14,
+      "count": 133
+    },
+    {
+      "clusterId": 15,
+      "count": 155
+    },
+    {
+      "clusterId": 16,
+      "count": 1817
+    },
+    {
+      "clusterId": 17,
+      "count": 230
+    },
+    {
+      "clusterId": 18,
+      "count": 131
+    },
+    {
+      "clusterId": 19,
+      "count": 112
+    },
+    {
+      "clusterId": 20,
+      "count": 161
+    },
+    {
+      "clusterId": 21,
+      "count": 251
+    },
+    {
+      "clusterId": 22,
+      "count": 135
+    },
+    {
+      "clusterId": 23,
+      "count": 171
+    },
+    {
+      "clusterId": 24,
+      "count": 131
+    },
+    {
+      "clusterId": 25,
+      "count": 193
+    },
+    {
+      "clusterId": 26,
+      "count": 103
+    },
+    {
+      "clusterId": 27,
+      "count": 286
+    }
+  ],
+  "diagnosticPlot": "data/viz/individual/hdbscan_diagnostics.png"
+}

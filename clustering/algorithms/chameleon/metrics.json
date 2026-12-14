@@ -1,0 +1,93 @@
+{
+  "key": "Chameleon",
+  "label": "Chameleon",
+  "slug": "chameleon",
+  "track": "Main",
+  "family": "Graph-Based Hierarchical",
+  "learningMode": "Transductive",
+  "parametric": false,
+  "supportsNoise": false,
+  "predictionNote": "Transductive k-NN spectral bisection + RI*RC^alpha graph merging; no native out-of-sample predict.",
+  "tuningMethod": "Transductive Validity + Subsample ARI Search",
+  "citation": "Karypis, Han & Kumar (IEEE Computer 1999)",
+  "doi": "10.1109/2.781637",
+  "repo": "In-notebook graph implementation",
+  "description": "Constructs a symmetric k-NN affinity graph, bisects into balanced subclusters via Fiedler spectral min-cut, and merges via Relative Interconnectivity and Closeness.",
+  "bestParams": "{'n_clusters': 8, 'n_sub': 48, 'knn': 15, 'alpha': 2.0}",
+  "nClusters": 8,
+  "noisePct": 0.0,
+  "noiseCount": 0,
+  "nEvaluated": 7990,
+  "silhouette": 0.3694,
+  "daviesBouldin": 0.7756,
+  "calinskiHarabasz": 2206.0,
+  "sizeCv": 1.343,
+  "minSize": 199,
+  "maxSize": 3970,
+  "medianSize": 366.5,
+  "runtimeS": 0.9766,
+  "peakMemoryMb": 11.57,
+  "stabilityAri": 0.5321,
+  "stabilityStd": 0.1389,
+  "stabilityCi95": [
+    0.3864,
+    0.6778
+  ],
+  "seedDeterministic": false,
+  "seedAriMean": 0.917,
+  "seedAriStd": 0.1659,
+  "objectiveName": "Graph Edges",
+  "objectiveValue": 75668.0,
+  "extraDiagnostics": {
+    "converged": true,
+    "n_iter": 40.0
+  },
+  "nmiGenre": 0.299,
+  "ariGenre": 0.0507,
+  "validPartition": true,
+  "coverage": true,
+  "granularity": true,
+  "stability": false,
+  "feasible": false,
+  "meanRank": null,
+  "selectionRank": null,
+  "configsTested": 12,
+  "validConfigs": 12,
+  "bestTuningScore": 0.2567,
+  "executionStatus": "Completed",
+  "clusterSizes": [
+    {
+      "clusterId": 0,
+      "count": 3970
+    },
+    {
+      "clusterId": 1,
+      "count": 243
+    },
+    {
+      "clusterId": 2,
+      "count": 2013
+    },
+    {
+      "clusterId": 3,
+      "count": 412
+    },
+    {
+      "clusterId": 4,
+      "count": 199
+    },
+    {
+      "clusterId": 5,
+      "count": 321
+    },
+    {
+      "clusterId": 6,
+      "count": 564
+    },
+    {
+      "clusterId": 7,
+      "count": 268
+    }
+  ],
+  "diagnosticPlot": "data/viz/individual/chameleon_diagnostics.png"
+}

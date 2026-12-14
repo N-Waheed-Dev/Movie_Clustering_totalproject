@@ -1,0 +1,165 @@
+{
+  "key": "DENCLUE",
+  "label": "DENCLUE",
+  "slug": "denclue",
+  "track": "Main",
+  "family": "Density Attractor (KDE)",
+  "learningMode": "Transductive",
+  "parametric": false,
+  "supportsNoise": true,
+  "predictionNote": "Transductive Gaussian-kernel gradient ascent to density attractors; no fast closed-form out-of-sample assignment.",
+  "tuningMethod": "Transductive Validity + Subsample ARI Search",
+  "citation": "Hinneburg & Keim (KDD 1998) / Hinneburg & Gabriel (IDA 2007)",
+  "doi": "10.1007/978-3-540-74825-0_7",
+  "repo": "In-notebook KDE hill-climbing",
+  "description": "Models non-parametric Gaussian kernel density over X, climbs modes to convergence (tol=1e-3), filters low-density outliers (xi), and merges attractors.",
+  "bestParams": "{'sigma': 1.05, 'xi': 0.03, 'merge_tol': 1.0}",
+  "nClusters": 26,
+  "noisePct": 1.78,
+  "noiseCount": 142,
+  "nEvaluated": 7848,
+  "silhouette": 0.601,
+  "daviesBouldin": 0.478,
+  "calinskiHarabasz": 7962.1,
+  "sizeCv": 0.9869,
+  "minSize": 54,
+  "maxSize": 1357,
+  "medianSize": 198.0,
+  "runtimeS": 22.7963,
+  "peakMemoryMb": 190.23,
+  "stabilityAri": 0.9685,
+  "stabilityStd": 0.0307,
+  "stabilityCi95": [
+    0.9363,
+    1.0
+  ],
+  "seedDeterministic": true,
+  "seedAriMean": 1.0,
+  "seedAriStd": 0.0,
+  "objectiveName": "Final Attractor Shift",
+  "objectiveValue": 0.2101,
+  "extraDiagnostics": {
+    "converged": false,
+    "n_iter": 18.0
+  },
+  "nmiGenre": 0.4764,
+  "ariGenre": 0.232,
+  "validPartition": true,
+  "coverage": true,
+  "granularity": false,
+  "stability": true,
+  "feasible": false,
+  "meanRank": null,
+  "selectionRank": null,
+  "configsTested": 4,
+  "validConfigs": 4,
+  "bestTuningScore": 0.4437,
+  "executionStatus": "Completed",
+  "clusterSizes": [
+    {
+      "clusterId": 0,
+      "count": 553
+    },
+    {
+      "clusterId": 1,
+      "count": 1357
+    },
+    {
+      "clusterId": 2,
+      "count": 264
+    },
+    {
+      "clusterId": 3,
+      "count": 109
+    },
+    {
+      "clusterId": 4,
+      "count": 949
+    },
+    {
+      "clusterId": 5,
+      "count": 328
+    },
+    {
+      "clusterId": 6,
+      "count": 476
+    },
+    {
+      "clusterId": 7,
+      "count": 230
+    },
+    {
+      "clusterId": 8,
+      "count": 564
+    },
+    {
+      "clusterId": 9,
+      "count": 155
+    },
+    {
+      "clusterId": 10,
+      "count": 158
+    },
+    {
+      "clusterId": 11,
+      "count": 268
+    },
+    {
+      "clusterId": 12,
+      "count": 451
+    },
+    {
+      "clusterId": 13,
+      "count": 113
+    },
+    {
+      "clusterId": 14,
+      "count": 112
+    },
+    {
+      "clusterId": 15,
+      "count": 403
+    },
+    {
+      "clusterId": 16,
+      "count": 55
+    },
+    {
+      "clusterId": 17,
+      "count": 301
+    },
+    {
+      "clusterId": 18,
+      "count": 199
+    },
+    {
+      "clusterId": 19,
+      "count": 57
+    },
+    {
+      "clusterId": 20,
+      "count": 103
+    },
+    {
+      "clusterId": 21,
+      "count": 197
+    },
+    {
+      "clusterId": 22,
+      "count": 153
+    },
+    {
+      "clusterId": 23,
+      "count": 109
+    },
+    {
+      "clusterId": 24,
+      "count": 130
+    },
+    {
+      "clusterId": 25,
+      "count": 54
+    }
+  ],
+  "diagnosticPlot": "data/viz/individual/denclue_diagnostics.png"
+}

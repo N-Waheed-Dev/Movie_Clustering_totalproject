@@ -1,0 +1,109 @@
+{
+  "key": "Bisecting K-Means",
+  "label": "Bisecting K-Means",
+  "slug": "bisecting-k-means",
+  "track": "Bonus",
+  "family": "Divisive Partitional",
+  "learningMode": "Inductive",
+  "parametric": true,
+  "supportsNoise": false,
+  "predictionNote": "Inductive hierarchical bisecting centroid assignment.",
+  "tuningMethod": "Holdout GridSearchCV (75/25)",
+  "citation": "Steinbach, Karypis & Kumar (KDD Workshop 2000)",
+  "doi": "Classic Divisive Baseline",
+  "repo": "scikit-learn",
+  "description": "Recursively bisects the largest/highest-SSE cluster with 2-means until k partitions are produced.",
+  "bestParams": "{'init': 'random', 'n_clusters': 12}",
+  "nClusters": 12,
+  "noisePct": 0.0,
+  "noiseCount": 0,
+  "nEvaluated": 7990,
+  "silhouette": 0.4794,
+  "daviesBouldin": 0.7846,
+  "calinskiHarabasz": 4048.3,
+  "sizeCv": 0.7702,
+  "minSize": 109,
+  "maxSize": 1695,
+  "medianSize": 528.5,
+  "runtimeS": 0.0465,
+  "peakMemoryMb": 1.72,
+  "stabilityAri": 0.7738,
+  "stabilityStd": 0.0627,
+  "stabilityCi95": [
+    0.708,
+    0.8395
+  ],
+  "seedDeterministic": false,
+  "seedAriMean": 0.8606,
+  "seedAriStd": 0.0742,
+  "objectiveName": "Divisive Inertia (SSE)",
+  "objectiveValue": 67188.97,
+  "extraDiagnostics": {
+    "converged": true,
+    "n_iter": null
+  },
+  "nmiGenre": 0.4257,
+  "ariGenre": 0.2196,
+  "validPartition": true,
+  "coverage": true,
+  "granularity": true,
+  "stability": true,
+  "feasible": true,
+  "meanRank": 5.8,
+  "selectionRank": 6,
+  "configsTested": 8,
+  "validConfigs": 8,
+  "bestTuningScore": 0.5073,
+  "executionStatus": "Completed",
+  "clusterSizes": [
+    {
+      "clusterId": 0,
+      "count": 442
+    },
+    {
+      "clusterId": 1,
+      "count": 1695
+    },
+    {
+      "clusterId": 2,
+      "count": 199
+    },
+    {
+      "clusterId": 3,
+      "count": 109
+    },
+    {
+      "clusterId": 4,
+      "count": 655
+    },
+    {
+      "clusterId": 5,
+      "count": 264
+    },
+    {
+      "clusterId": 6,
+      "count": 740
+    },
+    {
+      "clusterId": 7,
+      "count": 493
+    },
+    {
+      "clusterId": 8,
+      "count": 1021
+    },
+    {
+      "clusterId": 9,
+      "count": 1540
+    },
+    {
+      "clusterId": 10,
+      "count": 268
+    },
+    {
+      "clusterId": 11,
+      "count": 564
+    }
+  ],
+  "diagnosticPlot": "data/viz/individual/bisecting-k-means_diagnostics.png"
+}

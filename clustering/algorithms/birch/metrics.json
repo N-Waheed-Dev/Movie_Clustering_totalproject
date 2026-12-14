@@ -1,0 +1,101 @@
+{
+  "key": "BIRCH",
+  "label": "BIRCH",
+  "slug": "birch",
+  "track": "Main",
+  "family": "Hierarchical (CF-Tree)",
+  "learningMode": "Inductive",
+  "parametric": true,
+  "supportsNoise": false,
+  "predictionNote": "Inductive assignment to closest global CF subcluster centroid.",
+  "tuningMethod": "Holdout GridSearchCV (75/25)",
+  "citation": "Zhang, Ramakrishnan & Livny (SIGMOD 1996)",
+  "doi": "10.1145/233269.233324",
+  "repo": "scikit-learn",
+  "description": "Summarizes dense subclusters incrementally into Clustering Feature (CF) leaf vectors followed by global agglomerative clustering.",
+  "bestParams": "{'branching_factor': 50, 'n_clusters': 10, 'threshold': 0.3}",
+  "nClusters": 10,
+  "noisePct": 0.0,
+  "noiseCount": 0,
+  "nEvaluated": 7990,
+  "silhouette": 0.4495,
+  "daviesBouldin": 1.0013,
+  "calinskiHarabasz": 3441.3,
+  "sizeCv": 0.6597,
+  "minSize": 268,
+  "maxSize": 1687,
+  "medianSize": 520.0,
+  "runtimeS": 0.6081,
+  "peakMemoryMb": 0.58,
+  "stabilityAri": 0.7301,
+  "stabilityStd": 0.0417,
+  "stabilityCi95": [
+    0.6864,
+    0.7739
+  ],
+  "seedDeterministic": true,
+  "seedAriMean": 1.0,
+  "seedAriStd": 0.0,
+  "objectiveName": "CF Subclusters",
+  "objectiveValue": 277.0,
+  "extraDiagnostics": {
+    "converged": true,
+    "n_iter": null
+  },
+  "nmiGenre": 0.4231,
+  "ariGenre": 0.217,
+  "validPartition": true,
+  "coverage": true,
+  "granularity": true,
+  "stability": true,
+  "feasible": true,
+  "meanRank": 7.2,
+  "selectionRank": 9,
+  "configsTested": 9,
+  "validConfigs": 9,
+  "bestTuningScore": 0.4711,
+  "executionStatus": "Completed",
+  "clusterSizes": [
+    {
+      "clusterId": 0,
+      "count": 463
+    },
+    {
+      "clusterId": 1,
+      "count": 1687
+    },
+    {
+      "clusterId": 2,
+      "count": 1386
+    },
+    {
+      "clusterId": 3,
+      "count": 758
+    },
+    {
+      "clusterId": 4,
+      "count": 1531
+    },
+    {
+      "clusterId": 5,
+      "count": 564
+    },
+    {
+      "clusterId": 6,
+      "count": 403
+    },
+    {
+      "clusterId": 7,
+      "count": 268
+    },
+    {
+      "clusterId": 8,
+      "count": 476
+    },
+    {
+      "clusterId": 9,
+      "count": 454
+    }
+  ],
+  "diagnosticPlot": "data/viz/individual/birch_diagnostics.png"
+}

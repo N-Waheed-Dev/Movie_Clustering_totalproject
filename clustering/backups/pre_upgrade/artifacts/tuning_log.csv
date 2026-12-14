@@ -1,0 +1,84 @@
+model,params,holdout_silhouette,fit_time_s
+K-Means,"{'init': 'k-means++', 'n_clusters': 12, 'n_init': 10}",0.5229,0.048
+K-Means,"{'init': 'k-means++', 'n_clusters': 12, 'n_init': 5}",0.5109,0.028
+K-Means,"{'init': 'random', 'n_clusters': 12, 'n_init': 10}",0.4906,0.024
+K-Means,"{'init': 'random', 'n_clusters': 10, 'n_init': 5}",0.4852,0.012
+K-Means,"{'init': 'random', 'n_clusters': 10, 'n_init': 10}",0.4852,0.024
+K-Means,"{'init': 'random', 'n_clusters': 12, 'n_init': 5}",0.4643,0.016
+K-Means,"{'init': 'k-means++', 'n_clusters': 8, 'n_init': 10}",0.4634,0.034
+K-Means,"{'init': 'k-means++', 'n_clusters': 10, 'n_init': 10}",0.4559,0.043
+K-Means,"{'init': 'k-means++', 'n_clusters': 10, 'n_init': 5}",0.4559,0.017
+K-Means,"{'init': 'random', 'n_clusters': 8, 'n_init': 5}",0.4534,0.014
+K-Means,"{'init': 'random', 'n_clusters': 8, 'n_init': 10}",0.4534,0.024
+K-Means,"{'init': 'k-means++', 'n_clusters': 6, 'n_init': 5}",0.4502,0.02
+K-Means,"{'init': 'k-means++', 'n_clusters': 6, 'n_init': 10}",0.4502,0.034
+K-Means,"{'init': 'random', 'n_clusters': 6, 'n_init': 5}",0.4476,0.014
+K-Means,"{'init': 'random', 'n_clusters': 6, 'n_init': 10}",0.4476,0.026
+K-Means,"{'init': 'k-means++', 'n_clusters': 8, 'n_init': 5}",0.4425,0.02
+K-Medoids,"{'metric': 'euclidean', 'n_clusters': 10}",0.4707,0.994
+K-Medoids,"{'metric': 'euclidean', 'n_clusters': 6}",0.4501,1.382
+K-Medoids,"{'metric': 'cosine', 'n_clusters': 10}",0.4417,1.348
+K-Medoids,"{'metric': 'euclidean', 'n_clusters': 8}",0.4196,1.059
+K-Medoids,"{'metric': 'cosine', 'n_clusters': 8}",0.4022,1.022
+K-Medoids,"{'metric': 'cosine', 'n_clusters': 6}",0.3265,1.255
+BIRCH,"{'branching_factor': 50, 'n_clusters': 10, 'threshold': 0.3}",0.4711,0.131
+BIRCH,"{'branching_factor': 50, 'n_clusters': 8, 'threshold': 0.5}",0.4257,0.123
+BIRCH,"{'branching_factor': 50, 'n_clusters': 6, 'threshold': 0.7}",0.4227,0.126
+BIRCH,"{'branching_factor': 50, 'n_clusters': 10, 'threshold': 0.7}",0.4151,0.122
+BIRCH,"{'branching_factor': 50, 'n_clusters': 8, 'threshold': 0.3}",0.4096,0.133
+BIRCH,"{'branching_factor': 50, 'n_clusters': 10, 'threshold': 0.5}",0.3984,0.132
+BIRCH,"{'branching_factor': 50, 'n_clusters': 6, 'threshold': 0.3}",0.3553,0.151
+BIRCH,"{'branching_factor': 50, 'n_clusters': 6, 'threshold': 0.5}",0.3542,0.126
+BIRCH,"{'branching_factor': 50, 'n_clusters': 8, 'threshold': 0.7}",0.3435,0.125
+Chameleon,"{'alpha': 1.5, 'knn': 15, 'n_clusters': 8}",0.4591,0.241
+Chameleon,"{'alpha': 2.0, 'knn': 15, 'n_clusters': 8}",0.4591,0.259
+Chameleon,"{'alpha': 2.0, 'knn': 15, 'n_clusters': 10}",0.4456,0.263
+Chameleon,"{'alpha': 1.5, 'knn': 15, 'n_clusters': 10}",0.4456,0.242
+Chameleon,"{'alpha': 1.5, 'knn': 15, 'n_clusters': 6}",0.3907,0.255
+Chameleon,"{'alpha': 2.0, 'knn': 15, 'n_clusters': 6}",0.3907,0.246
+DBSCAN,"{'eps': 0.406, 'min_samples': 12}",-1.0,0.083
+DBSCAN,"{'eps': 0.406, 'min_samples': 20}",-1.0,0.081
+DBSCAN,"{'eps': 0.509, 'min_samples': 12}",-1.0,0.09
+DBSCAN,"{'eps': 0.509, 'min_samples': 20}",-1.0,0.14
+DBSCAN,"{'eps': 0.681, 'min_samples': 12}",-1.0,0.1
+DBSCAN,"{'eps': 0.681, 'min_samples': 20}",-1.0,0.103
+DBSCAN,"{'eps': 0.888, 'min_samples': 12}",-1.0,0.124
+DBSCAN,"{'eps': 0.888, 'min_samples': 20}",-1.0,0.122
+DBSCAN,"{'eps': 1.11, 'min_samples': 12}",-1.0,0.14
+DBSCAN,"{'eps': 1.11, 'min_samples': 20}",-1.0,0.142
+OPTICS,"{'min_cluster_size': 60, 'min_samples': 10, 'xi': 0.03}",-1.0,7.097
+OPTICS,"{'min_cluster_size': 60, 'min_samples': 10, 'xi': 0.05}",-1.0,7.551
+OPTICS,"{'min_cluster_size': 60, 'min_samples': 15, 'xi': 0.03}",-1.0,7.491
+OPTICS,"{'min_cluster_size': 60, 'min_samples': 15, 'xi': 0.05}",-1.0,7.278
+OPTICS,"{'min_cluster_size': 100, 'min_samples': 10, 'xi': 0.03}",-1.0,8.918
+OPTICS,"{'min_cluster_size': 100, 'min_samples': 10, 'xi': 0.05}",-1.0,7.901
+OPTICS,"{'min_cluster_size': 100, 'min_samples': 15, 'xi': 0.03}",-1.0,7.278
+OPTICS,"{'min_cluster_size': 100, 'min_samples': 15, 'xi': 0.05}",-1.0,7.368
+DENCLUE,"{'merge_tol': 0.6, 'sigma': 0.55, 'xi': 0.05}",-1.0,4.221
+DENCLUE,"{'merge_tol': 0.6, 'sigma': 0.55, 'xi': 0.12}",-1.0,3.927
+DENCLUE,"{'merge_tol': 0.6, 'sigma': 0.85, 'xi': 0.05}",-1.0,4.195
+DENCLUE,"{'merge_tol': 0.6, 'sigma': 0.85, 'xi': 0.12}",-1.0,4.406
+HDBSCAN,"{'min_cluster_size': 100, 'min_samples': 8}",0.6309,0.335
+HDBSCAN,"{'min_cluster_size': 60, 'min_samples': 15}",0.6027,0.339
+HDBSCAN,"{'min_cluster_size': 100, 'min_samples': 15}",0.5885,0.34
+HDBSCAN,"{'min_cluster_size': 140, 'min_samples': 8}",0.5693,0.338
+HDBSCAN,"{'min_cluster_size': 140, 'min_samples': 15}",0.5693,0.324
+HDBSCAN,"{'min_cluster_size': 60, 'min_samples': 8}",-1.0,0.34
+Bisecting K-Means,"{'init': 'random', 'n_clusters': 12}",0.5073,0.032
+Bisecting K-Means,"{'init': 'random', 'n_clusters': 10}",0.473,0.025
+Bisecting K-Means,"{'init': 'k-means++', 'n_clusters': 6}",0.4493,0.01
+Bisecting K-Means,"{'init': 'random', 'n_clusters': 8}",0.4462,0.016
+Bisecting K-Means,"{'init': 'k-means++', 'n_clusters': 8}",0.4431,0.02
+Bisecting K-Means,"{'init': 'random', 'n_clusters': 6}",0.4216,0.016
+Bisecting K-Means,"{'init': 'k-means++', 'n_clusters': 12}",0.41,0.033
+Bisecting K-Means,"{'init': 'k-means++', 'n_clusters': 10}",0.4035,0.03
+GMM,"{'covariance_type': 'full', 'n_components': 10}",0.4728,0.139
+GMM,"{'covariance_type': 'full', 'n_components': 8}",0.4393,0.075
+GMM,"{'covariance_type': 'diag', 'n_components': 10}",0.4338,0.088
+GMM,"{'covariance_type': 'full', 'n_components': 6}",0.393,0.107
+GMM,"{'covariance_type': 'diag', 'n_components': 6}",0.3879,0.072
+GMM,"{'covariance_type': 'diag', 'n_components': 8}",0.3503,0.086
+Agglomerative Ward,"{'linkage': 'ward', 'n_clusters': 10}",0.4828,0.861
+Agglomerative Ward,"{'linkage': 'ward', 'n_clusters': 8}",0.4782,1.077
+Agglomerative Ward,"{'linkage': 'ward', 'n_clusters': 12}",0.4755,0.888
+Agglomerative Ward,"{'linkage': 'ward', 'n_clusters': 6}",0.4414,0.907
