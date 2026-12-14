@@ -29,3 +29,5 @@ js/config.local.js
 # Raw Stitch export — design source, kept out of the repo because it is ~9 MB
 # of PNG screens. The extracted token spec lives in design/DESIGN.md.
 stitch-export/
+
+data.zip

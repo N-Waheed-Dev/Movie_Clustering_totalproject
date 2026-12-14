@@ -185,14 +185,28 @@
     }
 
     if (scored.length === 0 && baseQuery.length >= 3 && !/^\d+$/.test(raw)) {
+      var qNums = baseQuery.match(/\b\d+\b/g) || [];
       for (var f = 0; f < movies.length; f += 1) {
         var fm = movies[f];
         var ft = normalizeSearchText(fm.title);
+        var ftMain = ft.split(":")[0].trim();
         var fot = normalizeSearchText(fm.originalTitle);
-        var bestSim = Math.max(diceSimilarity(baseQuery, ft), fot ? diceSimilarity(baseQuery, fot) : 0);
-        if (bestSim >= 0.58) {
+        var fotMain = fot ? fot.split(":")[0].trim() : "";
+        var bestSim = Math.max(
+          diceSimilarity(baseQuery, ft),
+          diceSimilarity(baseQuery, ftMain),
+          fot ? diceSimilarity(baseQuery, fot) : 0,
+          fotMain ? diceSimilarity(baseQuery, fotMain) : 0
+        );
+        if (bestSim >= 0.56) {
           var yearBonus = yearHint && String(fm.year || "").trim() === yearHint ? 0.15 : 0;
-          scored.push({ movie: fm, tier: 0.4 + bestSim * 0.4 + yearBonus });
+          var numBonus = 0;
+          if (qNums.length) {
+            var candNums = (ft + " " + fot).match(/\b\d+\b/g) || [];
+            var allMatch = qNums.every(function (n) { return candNums.indexOf(n) !== -1; });
+            numBonus = allMatch ? 0.30 : (candNums.length ? -0.15 : 0);
+          }
+          scored.push({ movie: fm, tier: 0.4 + bestSim * 0.4 + yearBonus + numBonus });
         }
       }
     }
@@ -395,4 +409,157 @@
 
     return fetchJson(url, { noStore: true, signal: options.signal })
       .then(function (data) {
-        if (data && data.algorithm && data.algorithm.key && data.algorithm.key !== al
+        if (data && data.algorithm && data.algorithm.key && data.algorithm.key !== algo.key) {
+          throw new Error("Algorithm mismatch in response: expected " + algo.key + ", got " + data.algorithm.key);
+        }
+        queryResultCache.set(cacheKey, data);
+        return data;
+      })
+      .catch(function (err) {
+        if (err && err.name === "AbortError") throw err;
+        if (err && err.status && err.status >= 400 && err.status < 500) throw err;
+        return searchStatic("", algo.key, movieId).then(function (data) {
+          queryResultCache.set(cacheKey, data);
+          return data;
+        });
+      });
+  }
+
+  function searchSuggestions(query, limit) {
+    var q = String(query || "").trim();
+    if (q.length < 2) return Promise.resolve([]);
+    return loadCatalog().then(function (catalog) {
+      return findMatches(catalog.movies || [], q, limit || 7).map(function (m) {
+        return {
+          id: m.id,
+          title: m.title,
+          year: m.year || "",
+          rating: m.rating || 0
+        };
+      });
+    });
+  }
+
+  function tokenizeWords(text) {
+    return normalizeSearchText(text)
+      .replace(/[^a-z0-9\s]/g, " ")
+      .split(/\s+/)
+      .filter(function (w) { return w.length >= 3; });
+  }
+
+  function assignUnseenMovieFallback(tmdbMovie, genreNames, algoKey) {
+    var algo = resolveAlgorithmStrict(algoKey) || ALGORITHMS[0];
+    return Promise.all([loadCatalog(), loadComparison(), loadDescriptions()]).then(function (parts) {
+      var catalog = parts[0];
+      var comparison = parts[1];
+      var descriptions = parts[2];
+      var algoMeta = (comparison.models || []).find(function (m) { return m.key === algo.key; }) || algo;
+      var algoIndex = Array.isArray(catalog.algorithmOrder) ? catalog.algorithmOrder.indexOf(algo.key) : -1;
+      var queryGenres = (genreNames || []).map(function (g) { return String(g).toLowerCase(); });
+      var queryTokens = new Set(tokenizeWords((tmdbMovie.title || "") + " " + (tmdbMovie.overview || "")));
+      var queryYear = Number(tmdbMovie.year) || 0;
+
+      function scoreMovie(cand) {
+        var cGenres = (cand.genres || []).map(function (g) { return String(g).toLowerCase(); });
+        var inter = 0;
+        cGenres.forEach(function (g) { if (queryGenres.indexOf(g) !== -1) inter += 1; });
+        var union = Math.max(1, new Set(queryGenres.concat(cGenres)).size);
+        var gScore = queryGenres.length ? inter / union : 0;
+
+        var cTokens = tokenizeWords((cand.title || "") + " " + (cand.overview || ""));
+        var tHit = 0;
+        cTokens.forEach(function (tok) { if (queryTokens.has(tok)) tHit += 1; });
+        var tScore = queryTokens.size ? tHit / Math.max(4, Math.sqrt(queryTokens.size * Math.max(1, cTokens.length))) : 0;
+
+        var yScore = queryYear && cand.year ? Math.max(0, 1 - Math.abs(queryYear - Number(cand.year)) / 30) : 0.3;
+        return 0.50 * gScore + 0.35 * Math.min(1, tScore) + 0.15 * yScore;
+      }
+
+      if (algo.parametric) {
+        var algoDesc = descriptions[algo.key] || {};
+        var bestCid = null;
+        var bestClusterScore = -1;
+        var bestClusterObj = null;
+
+        Object.keys(algoDesc).forEach(function (cidKey) {
+          var cl = algoDesc[cidKey];
+          var dom = (cl.dominantGenres || []).map(function (g) { return String(g).toLowerCase(); });
+          var kws = (cl.commonKeywords || []).concat(cl.topTfidfTerms || []).map(function (k) { return normalizeSearchText(k); });
+          var gHit = 0;
+          queryGenres.forEach(function (g) { if (dom.indexOf(g) !== -1) gHit += 1; });
+          var kHit = 0;
+          kws.forEach(function (kw) {
+            if (queryTokens.has(kw) || (kw && tmdbMovie.overview && normalizeSearchText(tmdbMovie.overview).indexOf(kw) !== -1)) {
+              kHit += 1;
+            }
+          });
+          var yrDiff = queryYear && cl.medianYear ? Math.abs(queryYear - Number(cl.medianYear)) : 12;
+          var score = (queryGenres.length ? (gHit / Math.max(1, queryGenres.length)) * 0.6 : 0) +
+                      Math.min(1, kHit / 4) * 0.25 +
+                      Math.max(0, 1 - yrDiff / 35) * 0.15;
+          if (score > bestClusterScore) {
+            bestClusterScore = score;
+            bestCid = Number(cidKey);
+            bestClusterObj = cl;
+          }
+        });
+
+        var inCluster = (catalog.movies || []).filter(function (m) {
+          return Number(m.id) !== Number(tmdbMovie.id) &&
+                 algoIndex >= 0 &&
+                 Array.isArray(m.clusters) &&
+                 Number(m.clusters[algoIndex]) === bestCid;
+        });
+        var ranked = inCluster
+          .map(function (m) { return { movie: m, sim: scoreMovie(m) }; })
+          .sort(function (a, b) { return b.sim - a.sim; })
+          .slice(0, 12);
+
+        return {
+          mode: "centroid-profile-fallback",
+          algorithm: algoMeta,
+          clusterId: bestCid,
+          cluster: bestClusterObj,
+          similar: ranked.map(function (item) {
+            return toMovieSummary(item.movie, bestCid, Math.min(0.99, Math.max(0.15, item.sim)));
+          })
+        };
+      }
+
+      var eligible = (catalog.movies || []).filter(function (m) {
+        return Number(m.id) !== Number(tmdbMovie.id) &&
+               algoIndex >= 0 &&
+               Array.isArray(m.clusters) &&
+               Number(m.clusters[algoIndex]) >= 0;
+      });
+      var nn = eligible
+        .map(function (m) { return { movie: m, sim: scoreMovie(m) }; })
+        .sort(function (a, b) { return b.sim - a.sim; })
+        .slice(0, 12);
+      return {
+        mode: "nearest-neighbor-fallback",
+        algorithm: algoMeta,
+        clusterId: null,
+        cluster: null,
+        similar: nn.map(function (item) {
+          return toMovieSummary(item.movie, Number(item.movie.clusters[algoIndex]), Math.min(0.99, Math.max(0.15, item.sim)));
+        })
+      };
+    });
+  }
+
+  global.CineScopeClustering = {
+    ALGORITHMS: ALGORITHMS,
+    DEFAULT_ALGO: DEFAULT_ALGO,
+    DATASET_VERSION: DATASET_VERSION,
+    resolveAlgorithm: resolveAlgorithm,
+    resolveAlgorithmStrict: resolveAlgorithmStrict,
+    getModels: getModels,
+    searchByAlgorithm: searchByAlgorithm,
+    getMovieClustering: getMovieClustering,
+    searchSuggestions: searchSuggestions,
+    assignUnseenMovieFallback: assignUnseenMovieFallback,
+    loadCatalog: loadCatalog,
+    loadComparison: loadComparison
+  };
+})(window);

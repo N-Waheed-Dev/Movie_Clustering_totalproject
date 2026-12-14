@@ -106,6 +106,8 @@ async function getCatalogIndex(env, origin) {
   }
   const byId = new Map();
   catalog.movies.forEach(function (movie, idx) {
+    movie._nt = normalizeSearchText(movie.title);
+    movie._not = movie.originalTitle ? normalizeSearchText(movie.originalTitle) : "";
     byId.set(Number(movie.id), { movie: movie, idx: idx });
   });
   const indexed = {
@@ -143,7 +145,11 @@ function formatMovieSummary(movie, clusterId, similarity) {
 }
 
 function normalizeSearchText(s) {
-  return String(s || "")
+  const str = String(s || "");
+  if (!/[^\x20-\x7e]/.test(str)) {
+    return str.trim().toLowerCase();
+  }
+  return str
     .replace(/\u0130/g, "i")
     .replace(/\u0131/g, "i")
     .normalize("NFD")
@@ -194,8 +200,8 @@ function findMatches(movies, query, limit) {
   let exactTitleHitCount = 0;
   for (let i = 0; i < movies.length; i += 1) {
     const m = movies[i];
-    const t = normalizeSearchText(m.title);
-    const ot = normalizeSearchText(m.originalTitle);
+    const t = m._nt !== undefined ? m._nt : normalizeSearchText(m.title);
+    const ot = m._not !== undefined ? m._not : normalizeSearchText(m.originalTitle);
     const y = String(m.year || "").trim();
     const tWithYear = y ? `${t} (${y})` : t;
     let tier = -1;
@@ -216,14 +222,28 @@ function findMatches(movies, query, limit) {
   }
 
   if (scored.length === 0 && baseQuery.length >= 3 && !/^\d+$/.test(raw)) {
+    const qNums = baseQuery.match(/\b\d+\b/g) || [];
     for (let i = 0; i < movies.length; i += 1) {
       const m = movies[i];
-      const t = normalizeSearchText(m.title);
-      const ot = normalizeSearchText(m.originalTitle);
-      const bestSim = Math.max(diceSimilarity(baseQuery, t), ot ? diceSimilarity(baseQuery, ot) : 0);
-      if (bestSim >= 0.58) {
+      const t = m._nt !== undefined ? m._nt : normalizeSearchText(m.title);
+      const tMain = t.split(":")[0].trim();
+      const ot = m._not !== undefined ? m._not : normalizeSearchText(m.originalTitle);
+      const otMain = ot ? ot.split(":")[0].trim() : "";
+      const bestSim = Math.max(
+        diceSimilarity(baseQuery, t),
+        diceSimilarity(baseQuery, tMain),
+        ot ? diceSimilarity(baseQuery, ot) : 0,
+        otMain ? diceSimilarity(baseQuery, otMain) : 0
+      );
+      if (bestSim >= 0.56) {
         const yearBonus = yearHint && String(m.year || "").trim() === yearHint ? 0.15 : 0;
-        scored.push({ movie: m, tier: 0.4 + bestSim * 0.4 + yearBonus });
+        let numBonus = 0;
+        if (qNums.length) {
+          const candNums = `${t} ${ot}`.match(/\b\d+\b/g) || [];
+          const allMatch = qNums.every((n) => candNums.includes(n));
+          numBonus = allMatch ? 0.30 : (candNums.length ? -0.15 : 0);
+        }
+        scored.push({ movie: m, tier: 0.4 + bestSim * 0.4 + yearBonus + numBonus });
       }
     }
   }
@@ -381,15 +401,19 @@ async function handleClusteringApi(request, env, url) {
         );
       }
 
-      const matches = q ? findMatches(catalogIndex.movies, q, 12) : [];
       const hasExplicitId = url.searchParams.has("movieId") && String(url.searchParams.get("movieId") || "").trim() !== "";
       let chosen = null;
+      let matches = [];
       if (hasExplicitId) {
         if (Number.isFinite(requestedId) && requestedId > 0) {
           const byIdHit = catalogIndex.byId.get(requestedId);
-          if (byIdHit) chosen = byIdHit.movie;
+          if (byIdHit) {
+            chosen = byIdHit.movie;
+            matches = [chosen];
+          }
         }
       } else {
+        matches = q ? findMatches(catalogIndex.movies, q, 12) : [];
         if (matches.length) {
           chosen = matches[0];
         } else if (/^\d+$/.test(q)) {

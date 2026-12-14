@@ -80,16 +80,16 @@
             id: route.query.id || route.query.movieId,
             algo: algoSelect.value
           });
-        } else if (head === "movie" && segments[1]) {
+        } else if (head === "movie" && route.segments[1]) {
           var detailExp = document.getElementById("detail-explore-btn");
           var detailSim = document.getElementById("detail-similar-btn");
           if (detailExp) {
-            detailExp.setAttribute("href", "#/cluster-explorer?id=" + encodeURIComponent(segments[1]) + "&algo=" + encodeURIComponent(algoSelect.value));
+            detailExp.setAttribute("href", "#/cluster-explorer?id=" + encodeURIComponent(route.segments[1]) + "&algo=" + encodeURIComponent(algoSelect.value));
           }
           if (detailSim) {
             var titleNode = document.querySelector(".detail__info h1");
             var titleText = titleNode ? titleNode.textContent : "";
-            detailSim.setAttribute("href", "#/search?q=" + encodeURIComponent(titleText) + "&algo=" + encodeURIComponent(algoSelect.value) + "&movieId=" + encodeURIComponent(segments[1]));
+            detailSim.setAttribute("href", "#/search?q=" + encodeURIComponent(titleText) + "&algo=" + encodeURIComponent(algoSelect.value) + "&movieId=" + encodeURIComponent(route.segments[1]));
           }
         } else if (head === "") {
           var heroSim = document.getElementById("hero-similar-btn");
